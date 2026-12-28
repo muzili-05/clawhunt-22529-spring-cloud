@@ -1,0 +1,5 @@
+PASS baseline catalog, fixture, date separation and GET boundary validation
+PASS booking persistence, cross-client occupancy and conflict
+PASS invalid date/slot, missing fields and unknown device
+PASS concurrent conflicting requests: four rounds, four clients, exactly one success each
+ALL REQUESTED API CHECKS PASSED

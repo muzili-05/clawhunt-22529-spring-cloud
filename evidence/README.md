@@ -1,3 +1,7 @@
+## Final Node 24 Actions rerun
+
+[Actual run 52312507895](compose-ci-node24/README.md) passed all acceptance stages with zero check-run annotations. Tested commit 0be6928d9492c593ec980026e849ec2b606c19dd. All 65 original artifact files are in compose-ci-node24/. Previous runs below are retained as history.
+
 ## Current complete verification after independent review
 
 [Actual GitHub Actions run 52310318832](compose-ci-review/README.md) (tested SHA f6583b36eca4003bc55a09d8d55abf2648e962d7) passed initial/reference and all independent variants: four genuinely defective implementations rejected for specific behavioral reasons, and a different correct implementation passed both suites. The original 65 artifact files are under compose-ci-review/. The native and earlier CI evidence below is historical, not evidence for the revised verifier.

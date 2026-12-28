@@ -1,0 +1,5 @@
+NAME                      IMAGE                   COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+lab-reference-booking-1   lab-reference-booking   "java -jar /app/app.…"   booking   27 seconds ago   Up 21 seconds (healthy)   
+lab-reference-catalog-1   lab-reference-catalog   "java -jar /app/app.…"   catalog   27 seconds ago   Up 26 seconds (healthy)   
+lab-reference-gateway-1   lab-reference-gateway   "java -jar /app/app.…"   gateway   27 seconds ago   Up 15 seconds (healthy)   127.0.0.1:8080->8080/tcp
+lab-reference-web-1       lab-reference-web       "/docker-entrypoint.…"   web       27 seconds ago   Up 9 seconds (healthy)    127.0.0.1:5173->80/tcp

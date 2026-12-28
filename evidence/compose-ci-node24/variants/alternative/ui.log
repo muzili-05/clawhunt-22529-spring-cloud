@@ -1,0 +1,8 @@
+PASS desktop catalog, reservation list and date regression
+CHECK mobile booking controls
+PASS genuine mobile and desktop booking; independent-context refresh sees occupancy; mobile width
+OBSERVED 409; checking actual /api/equipment refresh
+PASS stale selection conflict and occupancy refresh
+PASS network failure retains selection; actual retry succeeds
+PASS invalid date is explained and prevents booking
+ALL REQUESTED UI CHECKS PASSED
