@@ -85,6 +85,7 @@ jobs:
                 grep -q 'PASS desktop catalog, reservation list and date regression' "$evidence/ui-expected-failure.log"
                 case "$kind" in
                   desktop-only)
+                    grep -q 'CHECK mobile booking controls' "$evidence/ui-expected-failure.log"
                     grep -Eq 'Locator expected to be visible|Mobile horizontal overflow|Mobile control outside usable viewport' "$evidence/ui-expected-failure.log" ;;
                   fake-success)
                     grep -q 'verify_book' "$evidence/ui-expected-failure.log"
@@ -92,7 +93,7 @@ jobs:
                   missing-confirmation)
                     grep -q 'expect(success).to_be_visible' "$evidence/ui-expected-failure.log" ;;
                   fake-refresh)
-                    grep -q 'PASS genuine mobile and desktop booking' "$evidence/ui-expected-failure.log"
+                    grep -q 'OBSERVED 409; checking actual /api/equipment refresh' "$evidence/ui-expected-failure.log"
                     grep -Eq 'waiting for event "response"|Timeout.*response' "$evidence/ui-expected-failure.log" ;;
                 esac
                 echo "PASS: correctly rejected $kind (exit $rc)" | tee "$evidence/verdict.log"

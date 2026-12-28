@@ -43,8 +43,8 @@ def board_visible(page):
 def reservation_visible(page, device, slot):
     listing=region(page,r"reservations|\u9884\u7ea6\u8bb0\u5f55")
     expect(listing).to_be_visible()
-    expect(listing.get_by_text(device,exact=False).first).to_be_visible()
-    expect(listing.get_by_text(slot,exact=False).first).to_be_visible()
+    entry=listing.get_by_role("listitem").or_(listing.get_by_role("row")).filter(has_text=device).filter(has_text=slot).first
+    expect(entry).to_be_visible()
 
 def mobile_fit(page):
     width=page.viewport_size["width"]
@@ -106,7 +106,9 @@ def full(browser, args):
     d=desktop.new_page(); m=mobile.new_page()
     for page in (d,m): page.set_default_timeout(12000)
     day="2030-05-17"
-    de=controls(d,args.ui,day); me=controls(m,args.ui,day,mobile=True)
+    de=controls(d,args.ui,day)
+    print("CHECK mobile booking controls")
+    me=controls(m,args.ui,day,mobile=True)
     mobile_fit(m)
     choose(m,me,"microscope-01","10:00")
     verify_book(m,cli,day,"microscope-01","10:00")
@@ -129,10 +131,11 @@ def full(browser, args):
     select=choose(m,me,"oscilloscope-01","10:00")
     check(cli.book(day,"oscilloscope-01","10:00")[0]==201,"Conflict fixture creation failed")
     check(cli.book(day,"oscilloscope-01","11:00")[0]==201,"Second remote change fixture failed")
-    with m.expect_response(lambda r:"/api/reservations" in r.url and r.request.method=="POST") as ev, \
-         m.expect_response(lambda r:f"/api/equipment?date={day}" in r.url and r.request.method=="GET") as refreshed:
-        m.get_by_role("button",name="Book",exact=True).click()
-    check(ev.value.status==409,"Conflict browser POST must return 409")
+    with m.expect_response(lambda r:f"/api/equipment?date={day}" in r.url and r.request.method=="GET") as refreshed:
+        with m.expect_response(lambda r:"/api/reservations" in r.url and r.request.method=="POST") as ev:
+            m.get_by_role("button",name="Book",exact=True).click()
+        check(ev.value.status==409,"Conflict browser POST must return 409")
+        print("OBSERVED 409; checking actual /api/equipment refresh")
     check(refreshed.value.status==200,"Conflict requires actual server refresh")
     expect(m.get_by_role("alert")).to_contain_text(re.compile("conflict|occupied|reserved|unavailable|already|占用|冲突|已预约",re.I))
     expect(select.locator('option[value="10:00"]')).to_be_disabled()
@@ -159,7 +162,11 @@ def full(browser, args):
     verify_book(m,cli,day,"laser-01","14:00")
     print("PASS network failure retains selection; actual retry succeeds")
     m.get_by_label("Date",exact=True).fill("2030-06-01")
-    expect(m.get_by_role("alert").filter(has_text=re.compile(r"date|may|\u65e5\u671f",re.I)).first).to_be_visible()
+    date_error=m.get_by_role("alert").filter(has_text=re.compile(r"date|may|\u65e5\u671f",re.I)).first
+    if not date_error.is_visible():
+        # Accept both immediate validation and explicit Refresh validation.
+        m.get_by_role("button",name="Refresh",exact=True).click()
+    expect(date_error).to_be_visible()
     expect(m.get_by_role("button",name="Book",exact=True)).to_be_disabled()
     print("PASS invalid date is explained and prevents booking")
     desktop.close(); mobile.close()

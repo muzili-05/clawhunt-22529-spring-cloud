@@ -22,7 +22,17 @@ def main():
         with (dest/'frontend/src/style.css').open('a',encoding='utf-8',newline='\n') as f:
             f.write('\n/* DELIBERATELY DEFECTIVE: no booking interface at phone viewport */\n@media(max-width:600px){ .side{display:none!important} }\n')
     elif a.kind=='fake-success':
-        replace_file(app,"async function book(){\n  if(!canBook.value)return","async function book(){\n  if(!canBook.value)return\n  status.value='Reservation confirmed.'; return")
+        # Replace the whole method, not an unreachable post-return tail;
+        # the deliberately deceptive variant must itself compile.
+        text=app.read_text(encoding='utf-8')
+        start_marker="async function book(){"
+        end_marker="\nwatch(day,"
+        if text.count(start_marker)!=1 or text.count(end_marker)!=1:
+            raise ValueError("Fake success markers not unique")
+        begin=text.index(start_marker)
+        end=text.index(end_marker,begin)
+        replacement="async function book(){\n  if(!canBook.value)return\n  status.value='Reservation confirmed.'\n}\n"
+        app.write_text(text[:begin]+replacement+text[end:],encoding='utf-8',newline='\n')
     elif a.kind=='missing-confirmation':
         replace_file(app,"status.value='Reservation confirmed.'","status.value=''")
     elif a.kind=='fake-refresh':

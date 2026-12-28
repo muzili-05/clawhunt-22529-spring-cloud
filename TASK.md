@@ -19,7 +19,7 @@ All public endpoints are routed through Spring Cloud Gateway. JSON keys are stab
 - `GET /api/equipment?date=2030-05-10` -> HTTP 200, `{"data":[{"id":"microscope-01","name":"...","slots":[{"time":"09:00","available":false}]}]}` (all three known devices and four time slots in actual response).
 - `GET /api/reservations?date=2030-05-10` -> HTTP 200, `{"data":[{"id":"...","deviceId":"microscope-01","date":"2030-05-10","slot":"09:00"}]}`.
 - `POST /api/reservations` body `{"deviceId":"microscope-01","date":"2030-05-12","slot":"10:00"}` -> HTTP 201, `{"data":{"id":"...","deviceId":"microscope-01","date":"2030-05-12","slot":"10:00"}}`.
-- Invalid/missing fields, malformed or out-of-range date, or unavailable configured slot -> 400. Unknown device -> 404. Already reserved slot -> 409 (no additional record). No requirement on precise error message bytes; it should be meaningful.
+- Invalid/missing fields, malformed or out-of-range date, or unavailable configured slot -> 400. Unknown device -> 404. Already reserved slot -> 409 (no additional record). No requirement on precise error message bytes; the JSON response must contain a meaningful nonempty message, detail or error field.
 
 ## Deterministic fixture
 Dates 2030-05-01 through 2030-05-31 inclusive (fixed exercise dates independent of real clock); devices `microscope-01`, `oscilloscope-01`, `laser-01`; daily slots `09:00`, `10:00`, `11:00`, `14:00`. On clean start, the microscope is already reserved at 09:00 on 2030-05-10 only; all other slot tuples are available. A fresh isolated database must be used before full acceptance; do not run against real or shared user data.
