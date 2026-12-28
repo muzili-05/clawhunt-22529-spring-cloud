@@ -13,11 +13,11 @@ This evidence covers clean native builds and startup, actual HTTP requests throu
 | Defective variant: fake success with no actual POST | FAIL as required; expected response never occurs | variants/fake-success/ui-expected-failure.log |
 | Alternate correct implementation: linear-scan availability, changed copy | full API + UI suites PASS | variants/alternative/api.log, variants/alternative/ui.log |
 | Native runner safety (port validation and loopback binding) | post-patch runtime smoke and port preflight | implementation/hardened-port-preflight.log, implementation/hardened-reference-smoke.log, implementation/hardened-initial-smoke.log |
-| Docker Compose | configuration provided; not run in the native cloud executor (Docker not installed) | environment.log |
+| Docker Compose (GitHub Actions) | PASS for both initial baseline/expected rejection and complete reference | compose-ci/README.md, compose-ci/reference-api.log, compose-ci/reference-ui.log |
 
 `environment.log` and `implementation/environment.txt` record actual versions and build commands. Per-workspace startup/service logs show actual processes. The dependency manifest is `implementation/resolved-dependency-manifest.json`. Each negative test is run independently after fresh startup, and a nonzero exit is an expected result only for that identified deliberately defective variant.
 
-The actual browser screenshots are captured by the verifier after real requests, not composited mockups. The public package may redact only executor-specific absolute working-directory prefixes in logs (replaced with `<workspace>` or `<variant workspace>`), leaving command arguments, test outputs, errors, timestamps and pass/fail results intact. Original unredacted logs are retained in the private working area. CI accepts a clean build using Docker Compose in a GitHub runner once the repository has been published and the workflow actually runs.
+The actual browser screenshots are captured by the verifier after real requests, not composited mockups. The public package may redact only executor-specific absolute working-directory prefixes in logs (replaced with `<workspace>` or `<variant workspace>`), leaving command arguments, test outputs, errors, timestamps and pass/fail results intact. Original unredacted logs are retained in the private working area. The successful GitHub Actions run actually built and exercised both workspaces using Docker Compose; see the separate Compose evidence below.
 
 ## Docker Compose acceptance
 
