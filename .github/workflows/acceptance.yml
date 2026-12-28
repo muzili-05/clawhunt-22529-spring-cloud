@@ -1,0 +1,56 @@
+name: Spring Cloud cross-device acceptance
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser verifier
+        run: |
+          python -m pip install -r verifier/requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Record real environment
+        run: |
+          set -o pipefail
+          mkdir -p ci-evidence
+          (date -u; uname -a; docker version; docker compose version; python --version; python -m pip show playwright) 2>&1 | tee ci-evidence/environment.log
+      - name: Initial workspace baseline and expected rejection
+        run: |
+          set -euo pipefail
+          docker compose -p lab-initial -f initial/compose.yaml up --build --wait 2>&1 | tee ci-evidence/initial-compose.log
+          python verifier/verify_api.py --baseline-only 2>&1 | tee ci-evidence/initial-api-baseline.log
+          python verifier/verify_ui.py --baseline-only --evidence ci-evidence/initial 2>&1 | tee ci-evidence/initial-ui-baseline.log
+          set +e
+          python verifier/verify_api.py 2>&1 | tee ci-evidence/initial-full-expected-failure.log
+          rc=${PIPESTATUS[0]}
+          set -e
+          test "$rc" -ne 0 || { echo 'ERROR: incomplete starter unexpectedly passed'; exit 1; }
+          grep -q 'Expected 201/data reservation' ci-evidence/initial-full-expected-failure.log
+          docker compose -p lab-initial -f initial/compose.yaml logs --no-color >ci-evidence/initial-services.log
+          docker compose -p lab-initial -f initial/compose.yaml down
+      - name: Reference workspace build, functional and browser verification
+        run: |
+          set -euo pipefail
+          docker compose -p lab-reference -f reference/compose.yaml up --build --wait 2>&1 | tee ci-evidence/reference-compose.log
+          python verifier/verify_api.py 2>&1 | tee ci-evidence/reference-api.log
+          python verifier/verify_ui.py --evidence ci-evidence/reference 2>&1 | tee ci-evidence/reference-ui.log
+          docker compose -p lab-reference -f reference/compose.yaml logs --no-color >ci-evidence/reference-services.log
+      - name: Cleanup isolated test services
+        if: always()
+        run: |
+          docker compose -p lab-reference -f reference/compose.yaml down || true
+          docker compose -p lab-initial -f initial/compose.yaml down || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-acceptance-evidence
+          path: ci-evidence/

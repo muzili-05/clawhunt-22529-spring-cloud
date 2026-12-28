@@ -1,0 +1,24 @@
+Actual native environment (Docker unavailable in this cloud host; Compose not executed).
+Commands used for build:
+  export JAVA_HOME=/tmp/clawhunt-tools/amazon-corretto-17.0.21.1.2-linux-x64
+  export PATH="$JAVA_HOME/bin:$PATH"
+  export MAVEN_OPTS="-Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts"
+  /tmp/clawhunt-tools/apache-maven-3.9.11/bin/mvn -U -B -s /tmp/clawhunt-maven-settings.xml -Dmaven.repo.local=/tmp/clawhunt-m2 package
+Maven settings configured the current cloud HTTP/HTTPS proxy host and port per command, no credentials required or committed.
+Frontend dependency install/build (each root):
+  npm install --cache /tmp/clawhunt-npm-cache --no-audit --no-fund (reference: created lockfile)
+  npm ci --cache /tmp/clawhunt-npm-cache --no-audit --no-fund (initial: reproduced lockfile)
+  npm run build
+Linux 6.18.64 x86_64
+openjdk version "17.0.21.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Corretto-17.0.21.1.2 (build 17.0.21.1+2-LTS)
+OpenJDK 64-Bit Server VM Corretto-17.0.21.1.2 (build 17.0.21.1+2-LTS, mixed mode, sharing)
+javac 17.0.21.1
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: /tmp/clawhunt-tools/apache-maven-3.9.11
+Java version: 17.0.21.1, vendor: Amazon.com Inc., runtime: /tmp/clawhunt-tools/amazon-corretto-17.0.21.1.2-linux-x64
+Default locale: en, platform encoding: UTF-8
+OS name: "linux", version: "6.18.64", arch: "amd64", family: "unix"
+v24.24.0
+11.21.3
+Corretto archive checksum: d8a350b5988f58e6186ddc1db584af170e9d56862816d4a578e9570d85307e2c

@@ -1,0 +1,19 @@
+server:
+  port: 8082
+spring:
+  application:
+    name: booking-service
+  datasource:
+    url: ${BOOKING_DB_URL:jdbc:h2:mem:lab;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE}
+    username: sa
+    password:
+  sql:
+    init:
+      mode: always
+catalog:
+  base-url: ${CATALOG_URL:http://127.0.0.1:8081}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health

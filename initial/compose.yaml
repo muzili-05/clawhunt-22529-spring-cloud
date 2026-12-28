@@ -1,0 +1,62 @@
+services:
+  catalog:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+      args:
+        MODULE: catalog-service
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8081/actuator/health"]
+      interval: 5s
+      timeout: 3s
+      start_period: 20s
+      retries: 30
+  booking:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+      args:
+        MODULE: booking-service
+    environment:
+      CATALOG_URL: http://catalog:8081
+    depends_on:
+      catalog:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8082/actuator/health"]
+      interval: 5s
+      timeout: 3s
+      start_period: 20s
+      retries: 30
+  gateway:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+      args:
+        MODULE: gateway-service
+    environment:
+      BOOKING_URL: http://booking:8082
+    depends_on:
+      booking:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${GATEWAY_PORT:-8080}:8080"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/api/equipment?date=2030-05-10"]
+      interval: 5s
+      timeout: 3s
+      start_period: 20s
+      retries: 30
+  web:
+    build:
+      context: frontend
+    ports:
+      - "127.0.0.1:${WEB_PORT:-5173}:80"
+    depends_on:
+      gateway:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://localhost/healthz"]
+      interval: 5s
+      timeout: 3s
+      retries: 10

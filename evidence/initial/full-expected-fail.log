@@ -1,0 +1,12 @@
+$ python verifier/verify_api.py
+PASS baseline catalog, fixture and date separation
+Traceback (most recent call last):
+  File "<workspace>/verifier/verify_api.py", line 122, in <module>
+    if not args.baseline_only: reference(c)
+                               ^^^^^^^^^^^^
+  File "<workspace>/verifier/verify_api.py", line 75, in reference
+    check(st==201 and isinstance(obj,dict) and isinstance(obj.get("data"),dict),
+  File "<workspace>/verifier/verify_api.py", line 17, in check
+    raise AssertionError(message)
+AssertionError: Expected 201/data reservation, received 501: {'timestamp': '2026-12-28T10:24:52.799+00:00', 'status': 501, 'error': 'Not Implemented', 'path': '/api/reservations'}
+Actual exit status: 1

@@ -1,0 +1,20 @@
+$ bash -n initial/run-local.sh && bash -n reference/run-local.sh
+$ CATALOG_PORT=abc ./initial/run-local.sh
+Invalid port for catalog_port: abc (expected 1..65535)
+exit=2
+$ CATALOG_PORT=18081 BOOKING_PORT=18081 ./initial/run-local.sh
+Duplicate port: booking_port and catalog_port use 18081
+exit=2
+$ CATALOG_PORT=abc ./reference/run-local.sh
+Invalid port for catalog_port: abc (expected 1..65535)
+exit=2
+$ CATALOG_PORT=18081 BOOKING_PORT=18081 ./reference/run-local.sh
+Duplicate port: booking_port and catalog_port use 18081
+exit=2
+$ python3: occupy own ephemeral loopback port then invoke both startup scripts
+initial occupied test on private test socket 56167:
+Port 56167 already in use on 127.0.0.1; choose an unused port
+exit=2
+reference occupied test on private test socket 56167:
+Port 56167 already in use on 127.0.0.1; choose an unused port
+exit=2

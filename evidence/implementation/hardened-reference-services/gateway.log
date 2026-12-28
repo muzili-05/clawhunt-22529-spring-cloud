@@ -1,0 +1,33 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.11)
+
+2026-12-28T02:27:00.479-08:00  INFO 193 --- [gateway-service] [           main] o.e.lab.gateway.GatewayApplication       : Starting GatewayApplication v1.0.0 using Java 17.0.21.1 with PID 193 (<workspace>/reference/gateway-service/target/gateway-service-1.0.0.jar started by agent in <workspace>/reference)
+2026-12-28T02:27:00.486-08:00  INFO 193 --- [gateway-service] [           main] o.e.lab.gateway.GatewayApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-28T02:27:03.026-08:00  INFO 193 --- [gateway-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0634f4ca-5b26-32c1-879b-1f1ccc31ffc3
+2026-12-28T02:27:05.039-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2026-12-28T02:27:05.039-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2026-12-28T02:27:05.039-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2026-12-28T02:27:05.039-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2026-12-28T02:27:05.039-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2026-12-28T02:27:05.039-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2026-12-28T02:27:05.039-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2026-12-28T02:27:05.039-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2026-12-28T02:27:05.040-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2026-12-28T02:27:05.040-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2026-12-28T02:27:05.040-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2026-12-28T02:27:05.040-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2026-12-28T02:27:05.040-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2026-12-28T02:27:05.040-08:00  INFO 193 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-12-28T02:27:05.398-08:00  INFO 193 --- [gateway-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-28T02:27:05.696-08:00  WARN 193 --- [gateway-service] [           main] io.netty.util.internal.MacAddressUtil    : Failed to find a usable hardware address from the network interfaces; using random bytes: 1a:e2:b0:b2:36:a8:f0:4c
+2026-12-28T02:27:05.745-08:00  INFO 193 --- [gateway-service] [           main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 18080 (http)
+2026-12-28T02:27:05.817-08:00  INFO 193 --- [gateway-service] [           main] o.e.lab.gateway.GatewayApplication       : Started GatewayApplication in 6.596 seconds (process running for 7.761)
+2026-12-28T02:27:07.773-08:00  INFO 193 --- [gateway-service] [ionShutdownHook] o.s.b.w.embedded.netty.GracefulShutdown  : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-28T02:27:07.778-08:00  INFO 193 --- [gateway-service] [ netty-shutdown] o.s.b.w.embedded.netty.GracefulShutdown  : Graceful shutdown complete

@@ -1,0 +1,16 @@
+Actual commands executed after native startup hardening (logs: hardened-port-preflight.log, hardened-{reference,initial}-smoke.log):
+  bash -n initial/run-local.sh && bash -n reference/run-local.sh
+  CATALOG_PORT=abc ./initial/run-local.sh
+  CATALOG_PORT=abc ./reference/run-local.sh
+  CATALOG_PORT=18081 BOOKING_PORT=18081 ./initial/run-local.sh
+  CATALOG_PORT=18081 BOOKING_PORT=18081 ./reference/run-local.sh
+  Python 3 socket test: open an ephemeral listener on 127.0.0.1 with socket.bind(('127.0.0.1',0)) and listen(); run each run-local.sh as subprocess with CATALOG_PORT set to socket port; assert status 2 and 'already in use'; socket closes on leaving context.
+  export JAVA_HOME=/tmp/clawhunt-tools/amazon-corretto-17.0.21.1.2-linux-x64
+  export PATH="$JAVA_HOME/bin:$PATH"
+  Each workspace sequentially (reference then initial), independent native command:
+    CATALOG_PORT=18081 BOOKING_PORT=18082 GATEWAY_PORT=18080 WEB_PORT=15173 LOG_DIR=<absolute evidence/implementation/hardened-{reference,initial}-services path> ./run-local.sh
+  Start the runner as background job and wait for actual GET success and runner PID alive.
+  curl --noproxy '*' -fsS 'http://127.0.0.1:15173/api/equipment?date=2030-05-10'
+  curl --noproxy '*' -fsS 'http://127.0.0.1:18080/api/reservations?date=2030-05-10'
+  Read /proc/net/tcp and /proc/net/tcp6, filter state LISTEN and four explicit ports, assert all bind IPv4 127.0.0.1 or IPv4-mapped loopback; verify all four present.
+  Send TERM only to the runner child PID created for this command, wait for termination, then check each four ports no longer accepts TCP connection via /dev/tcp.

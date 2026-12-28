@@ -1,0 +1,3 @@
+$ python verifier/verify_api.py --baseline-only
+PASS baseline catalog, fixture and date separation
+ALL REQUESTED API CHECKS PASSED

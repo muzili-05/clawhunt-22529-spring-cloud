@@ -1,0 +1,30 @@
+Generate variant: fake-success
+Created fake-success at <variant workspace>/fake-success; build and run independently against fresh fixture.
+$ npm run build
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> campus-lab-booking@1.0.0 build
+> vue-tsc --noEmit && vite build
+
+vite v6.2.5 building for production...
+transforming...
+[plugin vite:esbuild] src/App.vue?vue&type=script&setup=true&lang.ts: The following expression is not returned because of an automatically-inserted semicolon
+109|  async function book(){
+110|    if(!canBook.value)return
+111|    status.value='Reservation confirmed.'; return
+   |                                                 ^
+112|    submitting.value=true;status.value='';error.value=''
+113|    // Retain the user's selection on a transient POST failure; no optimistic state write.
+
+✓ 11 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.36 kB │ gzip:  0.27 kB
+dist/assets/index-CULJMjBV.css   2.78 kB │ gzip:  1.18 kB
+dist/assets/index-B_8gvQTW.js   67.31 kB │ gzip: 26.80 kB
+✓ built in 724ms
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

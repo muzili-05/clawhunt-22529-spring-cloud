@@ -1,0 +1,5 @@
+$ python verifier/verify_ui.py --base http://127.0.0.1:8080 --ui http://127.0.0.1:5173 --chromium /tmp/chromium --evidence evidence/reference
+PASS genuine mobile and desktop booking; independent-context refresh sees occupancy; mobile width
+PASS stale selection conflict and occupancy refresh
+PASS network failure retains selection; actual retry succeeds
+ALL REQUESTED UI CHECKS PASSED

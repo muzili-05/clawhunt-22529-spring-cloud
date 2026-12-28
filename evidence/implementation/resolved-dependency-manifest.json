@@ -1,0 +1,4208 @@
+{
+  "description": "Resolved dependencies observed in reference build; Maven entries from executable jar BOOT-INF/lib, npm entries from package-lock with installed package metadata where present. Missing POM license metadata may be inherited; not a license clearance assertion. Bundled third-party jars/node_modules not distributed in source package.",
+  "maven": [
+    {
+      "module": "catalog-service",
+      "file": "HdrHistogram-2.2.2.jar",
+      "sha256": "22d1d4316c4ec13a68b559e98c8256d69071593731da96136640f864fa14fad8",
+      "maven_metadata": [
+        {
+          "gav": "org.hdrhistogram:HdrHistogram:2.2.2",
+          "pom_licenses": [
+            {
+              "name": "Public Domain, per Creative Commons CC0",
+              "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+            },
+            {
+              "name": "BSD-2-Clause",
+              "url": "https://opensource.org/licenses/BSD-2-Clause"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt"
+      ],
+      "resolved_gav": "org.hdrhistogram:HdrHistogram:2.2.2",
+      "resolved_pom_licenses": [
+        {
+          "name": "Public Domain, per Creative Commons CC0",
+          "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "name": "BSD-2-Clause",
+          "url": "https://opensource.org/licenses/BSD-2-Clause"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/hdrhistogram/HdrHistogram/2.2.2/HdrHistogram-2.2.2.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "LatencyUtils-2.0.3.jar",
+      "sha256": "a32a9ffa06b2f4e01c5360f8f9df7bc5d9454a5d373cd8f361347fa5a57165ec",
+      "maven_metadata": [
+        {
+          "gav": "org.latencyutils:LatencyUtils:2.0.3",
+          "pom_licenses": [
+            {
+              "name": "Public Domain, per Creative Commons CC0",
+              "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.latencyutils:LatencyUtils:2.0.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "Public Domain, per Creative Commons CC0",
+          "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/latencyutils/LatencyUtils/2.0.3/LatencyUtils-2.0.3.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "jackson-annotations-2.19.4.jar",
+      "sha256": "ab26383fa3c10c0df1ffd1bb035d81161c059b1af71927d73c24473c058baa16",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.core:jackson-annotations:2.19.4",
+          "pom_licenses": [
+            {
+              "name": "The Apache Software License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.core:jackson-annotations:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.19.4/jackson-annotations-2.19.4.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "jackson-core-2.19.4.jar",
+      "sha256": "466ae4dc4f7054f51525f4211df411d9a64d65cc169995d32bf49e20e6f586e5",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.core:jackson-core:2.19.4",
+          "pom_licenses": [
+            {
+              "name": "The Apache Software License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.core:jackson-core:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.19.4/jackson-core-2.19.4.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "jackson-databind-2.19.4.jar",
+      "sha256": "b781c431be870deb0bf84421e99e774c256a701f4ba678df80248f55cd16ff74",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.core:jackson-databind:2.19.4",
+          "pom_licenses": [
+            {
+              "name": "The Apache Software License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.core:jackson-databind:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.19.4/jackson-databind-2.19.4.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "jackson-datatype-jdk8-2.19.4.jar",
+      "sha256": "c0e0dc3039f9a37a099b2602838f833ea8c15c56445a0eb5463d0c7e0c355da2",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.19.4",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.4/jackson-datatype-jdk8-2.19.4.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "jackson-datatype-jsr310-2.19.4.jar",
+      "sha256": "070af4d7c345cf975ff783138050678e6194e5bb88ab489385d0311a5fcb1585",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.19.4",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.4/jackson-datatype-jsr310-2.19.4.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "jackson-module-parameter-names-2.19.4.jar",
+      "sha256": "91a1f2f1b595c4d5c902a7d6d383354a3ba9bf87b19bdf1d473f55306f79c6e5",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.module:jackson-module-parameter-names:2.19.4",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.module:jackson-module-parameter-names:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-parameter-names/2.19.4/jackson-module-parameter-names-2.19.4.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "jakarta.annotation-api-2.1.1.jar",
+      "sha256": "5f65fdaf424eee2b55e1d882ba9bb376be93fb09b37b808be6e22e8851c909fe",
+      "maven_metadata": [
+        {
+          "gav": "jakarta.annotation:jakarta.annotation-api:2.1.1",
+          "pom_licenses": [
+            {
+              "name": "EPL 2.0",
+              "url": "http://www.eclipse.org/legal/epl-2.0"
+            },
+            {
+              "name": "GPL2 w/ CPE",
+              "url": "https://www.gnu.org/software/classpath/license.html"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.md",
+        "META-INF/NOTICE.md"
+      ],
+      "resolved_gav": "jakarta.annotation:jakarta.annotation-api:2.1.1",
+      "resolved_pom_licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "jul-to-slf4j-2.0.17.jar",
+      "sha256": "a7afcd23b9cfd1475e55c94f943b808c5922035e7e2c2a5c65a487a4106bc538",
+      "maven_metadata": [
+        {
+          "gav": "org.slf4j:jul-to-slf4j:2.0.17",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt"
+      ],
+      "resolved_gav": "org.slf4j:jul-to-slf4j:2.0.17",
+      "resolved_pom_licenses": [
+        {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "log4j-api-2.24.3.jar",
+      "sha256": "5b4a0a0cd0e751ded431c162442bdbdd53328d1f8bb2bae5fc1bbeee0f66d80f",
+      "maven_metadata": [
+        {
+          "gav": "org.apache.logging.log4j:log4j-api:2.24.3",
+          "pom_licenses": [
+            {
+              "name": "Apache-2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "org.apache.logging.log4j:log4j-api:2.24.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "log4j-to-slf4j-2.24.3.jar",
+      "sha256": "c7f2b0c612a4eb05b1587d1c880eb4cf5f4f53850676a8ede8da2b8fabb4f73f",
+      "maven_metadata": [
+        {
+          "gav": "org.apache.logging.log4j:log4j-to-slf4j:2.24.3",
+          "pom_licenses": [
+            {
+              "name": "Apache-2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "org.apache.logging.log4j:log4j-to-slf4j:2.24.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "logback-classic-1.5.32.jar",
+      "sha256": "2d4cf592db78be2de4d6140434c2fec170dcb16a09e8c8b7b207dbf5e31b848a",
+      "maven_metadata": [
+        {
+          "gav": "ch.qos.logback:logback-classic:1.5.32",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "ch.qos.logback:logback-classic:1.5.32",
+      "resolved_pom_licenses": [
+        {
+          "name": "Eclipse Public License - v 2.0",
+          "url": "https://www.eclipse.org/legal/epl-v20.html"
+        },
+        {
+          "name": "GNU Lesser General Public License",
+          "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.5.32/logback-classic-1.5.32.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "logback-core-1.5.32.jar",
+      "sha256": "6a904d5778d0e361a9692f9cbe68b1b0620ae0f3eda2ec2ed09102755bf036c4",
+      "maven_metadata": [
+        {
+          "gav": "ch.qos.logback:logback-core:1.5.32",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "ch.qos.logback:logback-core:1.5.32",
+      "resolved_pom_licenses": [
+        {
+          "name": "Eclipse Public License - v 2.0",
+          "url": "https://www.eclipse.org/legal/epl-v20.html"
+        },
+        {
+          "name": "GNU Lesser General Public License",
+          "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.5.32/logback-core-1.5.32.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "micrometer-commons-1.15.9.jar",
+      "sha256": "3fab2a0ff208d7cb52aee923c46db6451641037ec7c74d06cb03cc3689c39771",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "io.micrometer:micrometer-commons:1.15.9",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.15.9/micrometer-commons-1.15.9.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "micrometer-core-1.15.9.jar",
+      "sha256": "53f35fc706ab2d487897d786c05c797148401ba8ed3ffc50c9790c04fa678552",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "io.micrometer:micrometer-core:1.15.9",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-core/1.15.9/micrometer-core-1.15.9.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "micrometer-jakarta9-1.15.9.jar",
+      "sha256": "1db72d0b954b745c9ecdec89adf24049a6de40a7f21438b4edafbfcab31839d0",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "io.micrometer:micrometer-jakarta9:1.15.9",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-jakarta9/1.15.9/micrometer-jakarta9-1.15.9.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "micrometer-observation-1.15.9.jar",
+      "sha256": "9d2406587485b228abd64a90f7e8059a3fd0251f2289e931ae9c5286eaebfc1e",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "io.micrometer:micrometer-observation:1.15.9",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.15.9/micrometer-observation-1.15.9.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "slf4j-api-2.0.17.jar",
+      "sha256": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832",
+      "maven_metadata": [
+        {
+          "gav": "org.slf4j:slf4j-api:2.0.17",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt"
+      ],
+      "resolved_gav": "org.slf4j:slf4j-api:2.0.17",
+      "resolved_pom_licenses": [
+        {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "snakeyaml-2.4.jar",
+      "sha256": "ef779af5d29a9dde8cc70ce0341f5c6f7735e23edff9685ceaa9d35359b7bb7f",
+      "maven_metadata": [
+        {
+          "gav": "org.yaml:snakeyaml:2.4",
+          "pom_licenses": [
+            {
+              "name": "Apache License, Version 2.0",
+              "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.yaml:snakeyaml:2.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "spring-aop-6.2.16.jar",
+      "sha256": "2971f19ff56ec28a2833dbee3f5b8e9bce8a1015b18b2bef5ff070170d4b90f3",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-aop:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-aop/6.2.16/spring-aop-6.2.16.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "spring-beans-6.2.16.jar",
+      "sha256": "6cc57daaffa4a66fc2293062d7056b6f9ec122c65721c4b02e03ec810d4708af",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-beans:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.16/spring-beans-6.2.16.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "spring-boot-3.5.11.jar",
+      "sha256": "ebf6229eb151c8eaa398671cc130439248f48c309afde9dcc81b8acfaa0f5f9f",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/3.5.11/spring-boot-3.5.11.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "spring-boot-actuator-3.5.11.jar",
+      "sha256": "f59b2fe37b663fc17d33c0bd093b366c857392851d24be16323b3b7626ff28ab",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-actuator:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator/3.5.11/spring-boot-actuator-3.5.11.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "spring-boot-actuator-autoconfigure-3.5.11.jar",
+      "sha256": "7a30bd6c75553553e4e724f519d1e18bee6072da509ef0ebe70e20e469f9891c",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-actuator-autoconfigure:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator-autoconfigure/3.5.11/spring-boot-actuator-autoconfigure-3.5.11.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "spring-boot-autoconfigure-3.5.11.jar",
+      "sha256": "1bfb60bb35836b72119335fc575a91dcc2984ba4f7214deebb4ee8e44eb51efa",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-autoconfigure:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-autoconfigure/3.5.11/spring-boot-autoconfigure-3.5.11.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "spring-boot-jarmode-tools-3.5.11.jar",
+      "sha256": "c7f27e96aa51c7fd68460139069aa83b9c23a31c0b88a261c3b3cf0229585a8b",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-jarmode-tools:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0 (embedded license)",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "identity_source": "Spring Boot build plugin embedded jar, with explicit META-INF/LICENSE.txt and NOTICE.txt",
+      "embedded_license_header": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        https://www.apache.org/licenses/\n"
+    },
+    {
+      "module": "catalog-service",
+      "file": "spring-context-6.2.16.jar",
+      "sha256": "2e7feb5fd910cb4c77cf096c8dbb46701346e9a982b6aa60fb68b490966e4cb5",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-context:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.16/spring-context-6.2.16.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "spring-core-6.2.16.jar",
+      "sha256": "da9b13d75d42d7dd4e6a3a5a16c9bd703cc4a489eaa5effb860d67957c3752c2",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-core:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.2.16/spring-core-6.2.16.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "spring-expression-6.2.16.jar",
+      "sha256": "7e7ac47558ab9bc1077ebca196d9ec16ef44a5a0ac4eeaeb9e4342179a860028",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-expression:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-expression/6.2.16/spring-expression-6.2.16.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "spring-jcl-6.2.16.jar",
+      "sha256": "944b76bfa74677ead2fcb70f6660d84260ae064fcbfb718c5270568b5907947c",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-jcl:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/6.2.16/spring-jcl-6.2.16.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "spring-web-6.2.16.jar",
+      "sha256": "ec5f1f3f288e4c91c88e9067b05dcff2b936721888a0c8026d3640738e263567",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-web:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-web/6.2.16/spring-web-6.2.16.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "spring-webmvc-6.2.16.jar",
+      "sha256": "6be126bba6c6326901465dee7b4ceb8d97f1a2a59d7e5f5338e157f7239cfa97",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-webmvc:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/6.2.16/spring-webmvc-6.2.16.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "tomcat-embed-core-10.1.52.jar",
+      "sha256": "522f540d09d14c86e0d300d6c85d9604ccc951ade60678e16822410bad6658a8",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "org.apache.tomcat.embed:tomcat-embed-core:10.1.52",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-core/10.1.52/tomcat-embed-core-10.1.52.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "tomcat-embed-el-10.1.52.jar",
+      "sha256": "cbb6ed2e5746215273027e8a8083a4e2472e28c0132491f1e772f8fea5a5e0ac",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "org.apache.tomcat.embed:tomcat-embed-el:10.1.52",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-el/10.1.52/tomcat-embed-el-10.1.52.jar"
+    },
+    {
+      "module": "catalog-service",
+      "file": "tomcat-embed-websocket-10.1.52.jar",
+      "sha256": "27b1f5c0c94d96cf8cc222219d189e092fab7b2ddee48e8320a60248aa9d0e75",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "org.apache.tomcat.embed:tomcat-embed-websocket:10.1.52",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.52/tomcat-embed-websocket-10.1.52.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "HdrHistogram-2.2.2.jar",
+      "sha256": "22d1d4316c4ec13a68b559e98c8256d69071593731da96136640f864fa14fad8",
+      "maven_metadata": [
+        {
+          "gav": "org.hdrhistogram:HdrHistogram:2.2.2",
+          "pom_licenses": [
+            {
+              "name": "Public Domain, per Creative Commons CC0",
+              "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+            },
+            {
+              "name": "BSD-2-Clause",
+              "url": "https://opensource.org/licenses/BSD-2-Clause"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt"
+      ],
+      "resolved_gav": "org.hdrhistogram:HdrHistogram:2.2.2",
+      "resolved_pom_licenses": [
+        {
+          "name": "Public Domain, per Creative Commons CC0",
+          "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "name": "BSD-2-Clause",
+          "url": "https://opensource.org/licenses/BSD-2-Clause"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/hdrhistogram/HdrHistogram/2.2.2/HdrHistogram-2.2.2.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "HikariCP-6.3.3.jar",
+      "sha256": "709f378c05756280939ce50fc1b1f1a53bb8e1899dc1b249f21f12703640b48b",
+      "maven_metadata": [
+        {
+          "gav": "com.zaxxer:HikariCP:6.3.3",
+          "pom_licenses": [
+            {
+              "name": "The Apache Software License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "com.zaxxer:HikariCP:6.3.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/zaxxer/HikariCP/6.3.3/HikariCP-6.3.3.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "LatencyUtils-2.0.3.jar",
+      "sha256": "a32a9ffa06b2f4e01c5360f8f9df7bc5d9454a5d373cd8f361347fa5a57165ec",
+      "maven_metadata": [
+        {
+          "gav": "org.latencyutils:LatencyUtils:2.0.3",
+          "pom_licenses": [
+            {
+              "name": "Public Domain, per Creative Commons CC0",
+              "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.latencyutils:LatencyUtils:2.0.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "Public Domain, per Creative Commons CC0",
+          "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/latencyutils/LatencyUtils/2.0.3/LatencyUtils-2.0.3.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "h2-2.3.232.jar",
+      "sha256": "8dae62d22db8982c3dcb3826edb9c727c5d302063a67eef7d63d82de401f07d3",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "com.h2database:h2:2.3.232",
+      "resolved_pom_licenses": [
+        {
+          "name": "MPL 2.0",
+          "url": "https://www.mozilla.org/en-US/MPL/2.0/"
+        },
+        {
+          "name": "EPL 1.0",
+          "url": "https://opensource.org/licenses/eclipse-1.0.php"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/h2database/h2/2.3.232/h2-2.3.232.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "jackson-annotations-2.19.4.jar",
+      "sha256": "ab26383fa3c10c0df1ffd1bb035d81161c059b1af71927d73c24473c058baa16",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.core:jackson-annotations:2.19.4",
+          "pom_licenses": [
+            {
+              "name": "The Apache Software License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.core:jackson-annotations:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.19.4/jackson-annotations-2.19.4.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "jackson-core-2.19.4.jar",
+      "sha256": "466ae4dc4f7054f51525f4211df411d9a64d65cc169995d32bf49e20e6f586e5",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.core:jackson-core:2.19.4",
+          "pom_licenses": [
+            {
+              "name": "The Apache Software License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.core:jackson-core:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.19.4/jackson-core-2.19.4.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "jackson-databind-2.19.4.jar",
+      "sha256": "b781c431be870deb0bf84421e99e774c256a701f4ba678df80248f55cd16ff74",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.core:jackson-databind:2.19.4",
+          "pom_licenses": [
+            {
+              "name": "The Apache Software License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.core:jackson-databind:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.19.4/jackson-databind-2.19.4.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "jackson-datatype-jdk8-2.19.4.jar",
+      "sha256": "c0e0dc3039f9a37a099b2602838f833ea8c15c56445a0eb5463d0c7e0c355da2",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.19.4",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.4/jackson-datatype-jdk8-2.19.4.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "jackson-datatype-jsr310-2.19.4.jar",
+      "sha256": "070af4d7c345cf975ff783138050678e6194e5bb88ab489385d0311a5fcb1585",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.19.4",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.4/jackson-datatype-jsr310-2.19.4.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "jackson-module-parameter-names-2.19.4.jar",
+      "sha256": "91a1f2f1b595c4d5c902a7d6d383354a3ba9bf87b19bdf1d473f55306f79c6e5",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.module:jackson-module-parameter-names:2.19.4",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.module:jackson-module-parameter-names:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-parameter-names/2.19.4/jackson-module-parameter-names-2.19.4.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "jakarta.annotation-api-2.1.1.jar",
+      "sha256": "5f65fdaf424eee2b55e1d882ba9bb376be93fb09b37b808be6e22e8851c909fe",
+      "maven_metadata": [
+        {
+          "gav": "jakarta.annotation:jakarta.annotation-api:2.1.1",
+          "pom_licenses": [
+            {
+              "name": "EPL 2.0",
+              "url": "http://www.eclipse.org/legal/epl-2.0"
+            },
+            {
+              "name": "GPL2 w/ CPE",
+              "url": "https://www.gnu.org/software/classpath/license.html"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.md",
+        "META-INF/NOTICE.md"
+      ],
+      "resolved_gav": "jakarta.annotation:jakarta.annotation-api:2.1.1",
+      "resolved_pom_licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "jul-to-slf4j-2.0.17.jar",
+      "sha256": "a7afcd23b9cfd1475e55c94f943b808c5922035e7e2c2a5c65a487a4106bc538",
+      "maven_metadata": [
+        {
+          "gav": "org.slf4j:jul-to-slf4j:2.0.17",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt"
+      ],
+      "resolved_gav": "org.slf4j:jul-to-slf4j:2.0.17",
+      "resolved_pom_licenses": [
+        {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "log4j-api-2.24.3.jar",
+      "sha256": "5b4a0a0cd0e751ded431c162442bdbdd53328d1f8bb2bae5fc1bbeee0f66d80f",
+      "maven_metadata": [
+        {
+          "gav": "org.apache.logging.log4j:log4j-api:2.24.3",
+          "pom_licenses": [
+            {
+              "name": "Apache-2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "org.apache.logging.log4j:log4j-api:2.24.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "log4j-to-slf4j-2.24.3.jar",
+      "sha256": "c7f2b0c612a4eb05b1587d1c880eb4cf5f4f53850676a8ede8da2b8fabb4f73f",
+      "maven_metadata": [
+        {
+          "gav": "org.apache.logging.log4j:log4j-to-slf4j:2.24.3",
+          "pom_licenses": [
+            {
+              "name": "Apache-2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "org.apache.logging.log4j:log4j-to-slf4j:2.24.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "logback-classic-1.5.32.jar",
+      "sha256": "2d4cf592db78be2de4d6140434c2fec170dcb16a09e8c8b7b207dbf5e31b848a",
+      "maven_metadata": [
+        {
+          "gav": "ch.qos.logback:logback-classic:1.5.32",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "ch.qos.logback:logback-classic:1.5.32",
+      "resolved_pom_licenses": [
+        {
+          "name": "Eclipse Public License - v 2.0",
+          "url": "https://www.eclipse.org/legal/epl-v20.html"
+        },
+        {
+          "name": "GNU Lesser General Public License",
+          "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.5.32/logback-classic-1.5.32.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "logback-core-1.5.32.jar",
+      "sha256": "6a904d5778d0e361a9692f9cbe68b1b0620ae0f3eda2ec2ed09102755bf036c4",
+      "maven_metadata": [
+        {
+          "gav": "ch.qos.logback:logback-core:1.5.32",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "ch.qos.logback:logback-core:1.5.32",
+      "resolved_pom_licenses": [
+        {
+          "name": "Eclipse Public License - v 2.0",
+          "url": "https://www.eclipse.org/legal/epl-v20.html"
+        },
+        {
+          "name": "GNU Lesser General Public License",
+          "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.5.32/logback-core-1.5.32.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "micrometer-commons-1.15.9.jar",
+      "sha256": "3fab2a0ff208d7cb52aee923c46db6451641037ec7c74d06cb03cc3689c39771",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "io.micrometer:micrometer-commons:1.15.9",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.15.9/micrometer-commons-1.15.9.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "micrometer-core-1.15.9.jar",
+      "sha256": "53f35fc706ab2d487897d786c05c797148401ba8ed3ffc50c9790c04fa678552",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "io.micrometer:micrometer-core:1.15.9",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-core/1.15.9/micrometer-core-1.15.9.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "micrometer-jakarta9-1.15.9.jar",
+      "sha256": "1db72d0b954b745c9ecdec89adf24049a6de40a7f21438b4edafbfcab31839d0",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "io.micrometer:micrometer-jakarta9:1.15.9",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-jakarta9/1.15.9/micrometer-jakarta9-1.15.9.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "micrometer-observation-1.15.9.jar",
+      "sha256": "9d2406587485b228abd64a90f7e8059a3fd0251f2289e931ae9c5286eaebfc1e",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "io.micrometer:micrometer-observation:1.15.9",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.15.9/micrometer-observation-1.15.9.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "slf4j-api-2.0.17.jar",
+      "sha256": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832",
+      "maven_metadata": [
+        {
+          "gav": "org.slf4j:slf4j-api:2.0.17",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt"
+      ],
+      "resolved_gav": "org.slf4j:slf4j-api:2.0.17",
+      "resolved_pom_licenses": [
+        {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "snakeyaml-2.4.jar",
+      "sha256": "ef779af5d29a9dde8cc70ce0341f5c6f7735e23edff9685ceaa9d35359b7bb7f",
+      "maven_metadata": [
+        {
+          "gav": "org.yaml:snakeyaml:2.4",
+          "pom_licenses": [
+            {
+              "name": "Apache License, Version 2.0",
+              "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.yaml:snakeyaml:2.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-aop-6.2.16.jar",
+      "sha256": "2971f19ff56ec28a2833dbee3f5b8e9bce8a1015b18b2bef5ff070170d4b90f3",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-aop:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-aop/6.2.16/spring-aop-6.2.16.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-beans-6.2.16.jar",
+      "sha256": "6cc57daaffa4a66fc2293062d7056b6f9ec122c65721c4b02e03ec810d4708af",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-beans:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.16/spring-beans-6.2.16.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-boot-3.5.11.jar",
+      "sha256": "ebf6229eb151c8eaa398671cc130439248f48c309afde9dcc81b8acfaa0f5f9f",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/3.5.11/spring-boot-3.5.11.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-boot-actuator-3.5.11.jar",
+      "sha256": "f59b2fe37b663fc17d33c0bd093b366c857392851d24be16323b3b7626ff28ab",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-actuator:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator/3.5.11/spring-boot-actuator-3.5.11.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-boot-actuator-autoconfigure-3.5.11.jar",
+      "sha256": "7a30bd6c75553553e4e724f519d1e18bee6072da509ef0ebe70e20e469f9891c",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-actuator-autoconfigure:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator-autoconfigure/3.5.11/spring-boot-actuator-autoconfigure-3.5.11.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-boot-autoconfigure-3.5.11.jar",
+      "sha256": "1bfb60bb35836b72119335fc575a91dcc2984ba4f7214deebb4ee8e44eb51efa",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-autoconfigure:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-autoconfigure/3.5.11/spring-boot-autoconfigure-3.5.11.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-boot-jarmode-tools-3.5.11.jar",
+      "sha256": "c7f27e96aa51c7fd68460139069aa83b9c23a31c0b88a261c3b3cf0229585a8b",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-jarmode-tools:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0 (embedded license)",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "identity_source": "Spring Boot build plugin embedded jar, with explicit META-INF/LICENSE.txt and NOTICE.txt",
+      "embedded_license_header": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        https://www.apache.org/licenses/\n"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-context-6.2.16.jar",
+      "sha256": "2e7feb5fd910cb4c77cf096c8dbb46701346e9a982b6aa60fb68b490966e4cb5",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-context:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.16/spring-context-6.2.16.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-core-6.2.16.jar",
+      "sha256": "da9b13d75d42d7dd4e6a3a5a16c9bd703cc4a489eaa5effb860d67957c3752c2",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-core:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.2.16/spring-core-6.2.16.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-expression-6.2.16.jar",
+      "sha256": "7e7ac47558ab9bc1077ebca196d9ec16ef44a5a0ac4eeaeb9e4342179a860028",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-expression:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-expression/6.2.16/spring-expression-6.2.16.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-jcl-6.2.16.jar",
+      "sha256": "944b76bfa74677ead2fcb70f6660d84260ae064fcbfb718c5270568b5907947c",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-jcl:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/6.2.16/spring-jcl-6.2.16.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-jdbc-6.2.16.jar",
+      "sha256": "f3d725b6bb286087c19ef679c9a8b7abccf6a6ef12bd004765117805dc698676",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-jdbc:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-jdbc/6.2.16/spring-jdbc-6.2.16.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-tx-6.2.16.jar",
+      "sha256": "af5bc791d25429fd30874994b40b9a237f66600cc56f930fa970c27e388c5af1",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-tx:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-tx/6.2.16/spring-tx-6.2.16.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-web-6.2.16.jar",
+      "sha256": "ec5f1f3f288e4c91c88e9067b05dcff2b936721888a0c8026d3640738e263567",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-web:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-web/6.2.16/spring-web-6.2.16.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "spring-webmvc-6.2.16.jar",
+      "sha256": "6be126bba6c6326901465dee7b4ceb8d97f1a2a59d7e5f5338e157f7239cfa97",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-webmvc:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/6.2.16/spring-webmvc-6.2.16.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "tomcat-embed-core-10.1.52.jar",
+      "sha256": "522f540d09d14c86e0d300d6c85d9604ccc951ade60678e16822410bad6658a8",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "org.apache.tomcat.embed:tomcat-embed-core:10.1.52",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-core/10.1.52/tomcat-embed-core-10.1.52.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "tomcat-embed-el-10.1.52.jar",
+      "sha256": "cbb6ed2e5746215273027e8a8083a4e2472e28c0132491f1e772f8fea5a5e0ac",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "org.apache.tomcat.embed:tomcat-embed-el:10.1.52",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-el/10.1.52/tomcat-embed-el-10.1.52.jar"
+    },
+    {
+      "module": "booking-service",
+      "file": "tomcat-embed-websocket-10.1.52.jar",
+      "sha256": "27b1f5c0c94d96cf8cc222219d189e092fab7b2ddee48e8320a60248aa9d0e75",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "org.apache.tomcat.embed:tomcat-embed-websocket:10.1.52",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.52/tomcat-embed-websocket-10.1.52.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "HdrHistogram-2.2.2.jar",
+      "sha256": "22d1d4316c4ec13a68b559e98c8256d69071593731da96136640f864fa14fad8",
+      "maven_metadata": [
+        {
+          "gav": "org.hdrhistogram:HdrHistogram:2.2.2",
+          "pom_licenses": [
+            {
+              "name": "Public Domain, per Creative Commons CC0",
+              "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+            },
+            {
+              "name": "BSD-2-Clause",
+              "url": "https://opensource.org/licenses/BSD-2-Clause"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt"
+      ],
+      "resolved_gav": "org.hdrhistogram:HdrHistogram:2.2.2",
+      "resolved_pom_licenses": [
+        {
+          "name": "Public Domain, per Creative Commons CC0",
+          "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "name": "BSD-2-Clause",
+          "url": "https://opensource.org/licenses/BSD-2-Clause"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/hdrhistogram/HdrHistogram/2.2.2/HdrHistogram-2.2.2.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "LatencyUtils-2.0.3.jar",
+      "sha256": "a32a9ffa06b2f4e01c5360f8f9df7bc5d9454a5d373cd8f361347fa5a57165ec",
+      "maven_metadata": [
+        {
+          "gav": "org.latencyutils:LatencyUtils:2.0.3",
+          "pom_licenses": [
+            {
+              "name": "Public Domain, per Creative Commons CC0",
+              "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.latencyutils:LatencyUtils:2.0.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "Public Domain, per Creative Commons CC0",
+          "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/latencyutils/LatencyUtils/2.0.3/LatencyUtils-2.0.3.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "android-json-0.0.20131108.vaadin1.jar",
+      "sha256": "dfb7bae2f404cfe0b72b4d23944698cb716b7665171812a0a4d0f5926c0fac79",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "com.vaadin.external.google:android-json:0.0.20131108.vaadin1",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "bcprov-jdk18on-1.80.jar",
+      "sha256": "e8ad209f8c58d291a37ca9750e9e9fac60596956c983e49dd8282381dd8b3249",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.bouncycastle:bcprov-jdk18on:1.80",
+      "resolved_pom_licenses": [
+        {
+          "name": "Bouncy Castle Licence",
+          "url": "https://www.bouncycastle.org/licence.html"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.80/bcprov-jdk18on-1.80.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "classmate-1.7.3.jar",
+      "sha256": "75fbda45456f123fb6e2028a6189442d8d0730b357adce4c0a6d7e789f70669b",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml:classmate:1.7.3",
+          "pom_licenses": [
+            {
+              "name": "Apache License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml:classmate:1.7.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/classmate/1.7.3/classmate-1.7.3.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "hibernate-validator-8.0.3.Final.jar",
+      "sha256": "2ad24670fd08e21d3f43d3105d5326bd5ef6b01e819c5cd103823866b954517e",
+      "maven_metadata": [
+        {
+          "gav": "org.hibernate.validator:hibernate-validator:8.0.3.Final",
+          "pom_licenses": [
+            {
+              "name": "Apache License 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.hibernate.validator:hibernate-validator:8.0.3.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/hibernate/validator/hibernate-validator/8.0.3.Final/hibernate-validator-8.0.3.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "jackson-annotations-2.19.4.jar",
+      "sha256": "ab26383fa3c10c0df1ffd1bb035d81161c059b1af71927d73c24473c058baa16",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.core:jackson-annotations:2.19.4",
+          "pom_licenses": [
+            {
+              "name": "The Apache Software License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.core:jackson-annotations:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.19.4/jackson-annotations-2.19.4.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "jackson-core-2.19.4.jar",
+      "sha256": "466ae4dc4f7054f51525f4211df411d9a64d65cc169995d32bf49e20e6f586e5",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.core:jackson-core:2.19.4",
+          "pom_licenses": [
+            {
+              "name": "The Apache Software License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.core:jackson-core:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.19.4/jackson-core-2.19.4.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "jackson-databind-2.19.4.jar",
+      "sha256": "b781c431be870deb0bf84421e99e774c256a701f4ba678df80248f55cd16ff74",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.core:jackson-databind:2.19.4",
+          "pom_licenses": [
+            {
+              "name": "The Apache Software License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.core:jackson-databind:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.19.4/jackson-databind-2.19.4.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "jackson-datatype-jdk8-2.19.4.jar",
+      "sha256": "c0e0dc3039f9a37a099b2602838f833ea8c15c56445a0eb5463d0c7e0c355da2",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.19.4",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.4/jackson-datatype-jdk8-2.19.4.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "jackson-datatype-jsr310-2.19.4.jar",
+      "sha256": "070af4d7c345cf975ff783138050678e6194e5bb88ab489385d0311a5fcb1585",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.19.4",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.4/jackson-datatype-jsr310-2.19.4.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "jackson-module-parameter-names-2.19.4.jar",
+      "sha256": "91a1f2f1b595c4d5c902a7d6d383354a3ba9bf87b19bdf1d473f55306f79c6e5",
+      "maven_metadata": [
+        {
+          "gav": "com.fasterxml.jackson.module:jackson-module-parameter-names:2.19.4",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "com.fasterxml.jackson.module:jackson-module-parameter-names:2.19.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-parameter-names/2.19.4/jackson-module-parameter-names-2.19.4.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "jakarta.annotation-api-2.1.1.jar",
+      "sha256": "5f65fdaf424eee2b55e1d882ba9bb376be93fb09b37b808be6e22e8851c909fe",
+      "maven_metadata": [
+        {
+          "gav": "jakarta.annotation:jakarta.annotation-api:2.1.1",
+          "pom_licenses": [
+            {
+              "name": "EPL 2.0",
+              "url": "http://www.eclipse.org/legal/epl-2.0"
+            },
+            {
+              "name": "GPL2 w/ CPE",
+              "url": "https://www.gnu.org/software/classpath/license.html"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.md",
+        "META-INF/NOTICE.md"
+      ],
+      "resolved_gav": "jakarta.annotation:jakarta.annotation-api:2.1.1",
+      "resolved_pom_licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "jakarta.validation-api-3.0.2.jar",
+      "sha256": "291c25e6910cc6a7ebd96d4c6baebf6d7c37676c5482c2d96146e901b62c1fc9",
+      "maven_metadata": [
+        {
+          "gav": "jakarta.validation:jakarta.validation-api:3.0.2",
+          "pom_licenses": [
+            {
+              "name": "Apache License 2.0",
+              "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "jakarta.validation:jakarta.validation-api:3.0.2",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "jboss-logging-3.6.2.Final.jar",
+      "sha256": "f423e07bffce73bf2b6cc872f30981c06fe9cfd5a86a0b4f5fbdd11cfe0148e0",
+      "maven_metadata": [
+        {
+          "gav": "org.jboss.logging:jboss-logging:3.6.2.Final",
+          "pom_licenses": [
+            {
+              "name": "Apache License 2.0",
+              "url": "https://repository.jboss.org/licenses/apache-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.jboss.logging:jboss-logging:3.6.2.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License 2.0",
+          "url": "https://repository.jboss.org/licenses/apache-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/jboss/logging/jboss-logging/3.6.2.Final/jboss-logging-3.6.2.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "jul-to-slf4j-2.0.17.jar",
+      "sha256": "a7afcd23b9cfd1475e55c94f943b808c5922035e7e2c2a5c65a487a4106bc538",
+      "maven_metadata": [
+        {
+          "gav": "org.slf4j:jul-to-slf4j:2.0.17",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt"
+      ],
+      "resolved_gav": "org.slf4j:jul-to-slf4j:2.0.17",
+      "resolved_pom_licenses": [
+        {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "log4j-api-2.24.3.jar",
+      "sha256": "5b4a0a0cd0e751ded431c162442bdbdd53328d1f8bb2bae5fc1bbeee0f66d80f",
+      "maven_metadata": [
+        {
+          "gav": "org.apache.logging.log4j:log4j-api:2.24.3",
+          "pom_licenses": [
+            {
+              "name": "Apache-2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "org.apache.logging.log4j:log4j-api:2.24.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "log4j-to-slf4j-2.24.3.jar",
+      "sha256": "c7f2b0c612a4eb05b1587d1c880eb4cf5f4f53850676a8ede8da2b8fabb4f73f",
+      "maven_metadata": [
+        {
+          "gav": "org.apache.logging.log4j:log4j-to-slf4j:2.24.3",
+          "pom_licenses": [
+            {
+              "name": "Apache-2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "org.apache.logging.log4j:log4j-to-slf4j:2.24.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "logback-classic-1.5.32.jar",
+      "sha256": "2d4cf592db78be2de4d6140434c2fec170dcb16a09e8c8b7b207dbf5e31b848a",
+      "maven_metadata": [
+        {
+          "gav": "ch.qos.logback:logback-classic:1.5.32",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "ch.qos.logback:logback-classic:1.5.32",
+      "resolved_pom_licenses": [
+        {
+          "name": "Eclipse Public License - v 2.0",
+          "url": "https://www.eclipse.org/legal/epl-v20.html"
+        },
+        {
+          "name": "GNU Lesser General Public License",
+          "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.5.32/logback-classic-1.5.32.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "logback-core-1.5.32.jar",
+      "sha256": "6a904d5778d0e361a9692f9cbe68b1b0620ae0f3eda2ec2ed09102755bf036c4",
+      "maven_metadata": [
+        {
+          "gav": "ch.qos.logback:logback-core:1.5.32",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "ch.qos.logback:logback-core:1.5.32",
+      "resolved_pom_licenses": [
+        {
+          "name": "Eclipse Public License - v 2.0",
+          "url": "https://www.eclipse.org/legal/epl-v20.html"
+        },
+        {
+          "name": "GNU Lesser General Public License",
+          "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.5.32/logback-core-1.5.32.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "micrometer-commons-1.15.9.jar",
+      "sha256": "3fab2a0ff208d7cb52aee923c46db6451641037ec7c74d06cb03cc3689c39771",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "io.micrometer:micrometer-commons:1.15.9",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.15.9/micrometer-commons-1.15.9.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "micrometer-core-1.15.9.jar",
+      "sha256": "53f35fc706ab2d487897d786c05c797148401ba8ed3ffc50c9790c04fa678552",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "io.micrometer:micrometer-core:1.15.9",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-core/1.15.9/micrometer-core-1.15.9.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "micrometer-jakarta9-1.15.9.jar",
+      "sha256": "1db72d0b954b745c9ecdec89adf24049a6de40a7f21438b4edafbfcab31839d0",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "io.micrometer:micrometer-jakarta9:1.15.9",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-jakarta9/1.15.9/micrometer-jakarta9-1.15.9.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "micrometer-observation-1.15.9.jar",
+      "sha256": "9d2406587485b228abd64a90f7e8059a3fd0251f2289e931ae9c5286eaebfc1e",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "io.micrometer:micrometer-observation:1.15.9",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.15.9/micrometer-observation-1.15.9.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-buffer-4.1.131.Final.jar",
+      "sha256": "5bb114bc74ce3d470f49ff664485091cf0ab4911e28f282656fb3d3f565dce8f",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-buffer:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-buffer:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-buffer/4.1.131.Final/netty-buffer-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-codec-4.1.131.Final.jar",
+      "sha256": "a38007e8d368764c7737fd1b6d5f74f905324da66cbb9ed2dba6db471a2517f4",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-codec:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-codec:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec/4.1.131.Final/netty-codec-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-codec-dns-4.1.131.Final.jar",
+      "sha256": "f6158882208c0d00f4b8f78787a5ed37ccdbb193541a1a168dfb3239a5b7e442",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-codec-dns:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-codec-dns:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-dns/4.1.131.Final/netty-codec-dns-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-codec-http-4.1.131.Final.jar",
+      "sha256": "2d3319063bebc3c2252c68480a1d44b8e400be0b4d6a65266d4d91b7a4f32e4b",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-codec-http:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-codec-http:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-http/4.1.131.Final/netty-codec-http-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-codec-http2-4.1.131.Final.jar",
+      "sha256": "df8beeb7f083b6f22de5106078323b9f836f4b2686817de35d3da49f87179c73",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-codec-http2:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-codec-http2:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-http2/4.1.131.Final/netty-codec-http2-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-codec-socks-4.1.131.Final.jar",
+      "sha256": "eaf05f836b229666215aa84f3daf7c9618ca670d50230c29ac0e4b8626565e18",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-codec-socks:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-codec-socks:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-socks/4.1.131.Final/netty-codec-socks-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-common-4.1.131.Final.jar",
+      "sha256": "0ba0ff177ffc0c67aaf12bfcaac5423e1f899fa8bb5634394c1512d0e53fc1d4",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-common:4.1.131.Final",
+          "pom_licenses": []
+        },
+        {
+          "gav": "org.jctools:jctools-core:4.0.5",
+          "pom_licenses": [
+            {
+              "name": "Apache License, Version 2.0",
+              "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-common:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-common/4.1.131.Final/netty-common-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-handler-4.1.131.Final.jar",
+      "sha256": "0a2fbcc3b9dec45dad5ca0c945ea0261e3df0d11522f62d51c8e5237b3c6cac2",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-handler:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-handler:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-handler/4.1.131.Final/netty-handler-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-handler-proxy-4.1.131.Final.jar",
+      "sha256": "e79b668f2b97c9f2940d3babbaab509ef21a2f8f3b2eaded7a973096021633aa",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-handler-proxy:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-handler-proxy:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-handler-proxy/4.1.131.Final/netty-handler-proxy-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-resolver-4.1.131.Final.jar",
+      "sha256": "0fa9960663f0defef2253bf4f2c9f29e4497fad29e9ecab597de93dcd1d04c39",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-resolver:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-resolver:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-resolver/4.1.131.Final/netty-resolver-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-resolver-dns-4.1.131.Final.jar",
+      "sha256": "9e29774c15075eea74cdd4896d9c4c95c931c526b8a9524d8b30adccc6d4975e",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-resolver-dns:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-resolver-dns:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns/4.1.131.Final/netty-resolver-dns-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-resolver-dns-classes-macos-4.1.131.Final.jar",
+      "sha256": "e3fb127cc5337bd8559851c4565b9512756660277588e53691d287563916a06b",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-resolver-dns-classes-macos:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-resolver-dns-classes-macos:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns-classes-macos/4.1.131.Final/netty-resolver-dns-classes-macos-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-resolver-dns-native-macos-4.1.131.Final-osx-x86_64.jar",
+      "sha256": "1dfc3d5ef5f88aea766dec6ec7ca69cfe4f285cec50658e4532214c9f65a3da1",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-resolver-dns-native-macos:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-resolver-dns-native-macos:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns-native-macos/4.1.131.Final/netty-resolver-dns-native-macos-4.1.131.Final-osx-x86_64.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-transport-4.1.131.Final.jar",
+      "sha256": "b7556f626c5efb730b321fc522bec06e29fea7f231f28c763e201356e59e331a",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-transport:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-transport:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport/4.1.131.Final/netty-transport-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-transport-classes-epoll-4.1.131.Final.jar",
+      "sha256": "6ad7651484d699cdd4846793dca058cfa321e667c1e44f9e2b97b675649fa1ca",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-transport-classes-epoll:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-transport-classes-epoll:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-epoll/4.1.131.Final/netty-transport-classes-epoll-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-transport-native-epoll-4.1.131.Final-linux-x86_64.jar",
+      "sha256": "8c8cbcf30fae219cb81da34f5dad44086a0f569442362001c873dbdaae34d1c8",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-transport-native-epoll:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-transport-native-epoll:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.1.131.Final/netty-transport-native-epoll-4.1.131.Final-linux-x86_64.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "netty-transport-native-unix-common-4.1.131.Final.jar",
+      "sha256": "92d1d132c01aa0cc42d8f48bf8ce06b6a0ed919a315793b637dc634c5c2f350c",
+      "maven_metadata": [
+        {
+          "gav": "io.netty:netty-transport-native-unix-common:4.1.131.Final",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "io.netty:netty-transport-native-unix-common:4.1.131.Final",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-unix-common/4.1.131.Final/netty-transport-native-unix-common-4.1.131.Final.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "reactive-streams-1.0.4.jar",
+      "sha256": "f75ca597789b3dac58f61857b9ac2e1034a68fa672db35055a8fb4509e325f28",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.reactivestreams:reactive-streams:1.0.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "MIT-0",
+          "url": "https://spdx.org/licenses/MIT-0.html"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "reactor-core-3.7.16.jar",
+      "sha256": "1b22531e50a243d486b9a9f95bf21b4ddb0d0ebcae4e02584a91912d1dec5a0c",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE"
+      ],
+      "resolved_gav": "io.projectreactor:reactor-core:3.7.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/projectreactor/reactor-core/3.7.16/reactor-core-3.7.16.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "reactor-extra-3.5.4.jar",
+      "sha256": "48929f40edaa4d0c64656fabb0510060d595d5a7fbb5777e5859fc149b3c3ea6",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE"
+      ],
+      "resolved_gav": "io.projectreactor.addons:reactor-extra:3.5.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/projectreactor/addons/reactor-extra/3.5.4/reactor-extra-3.5.4.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "reactor-netty-core-1.2.15.jar",
+      "sha256": "f95b7d1a4571229ebf9e3a89af567153eb148c331d59e082ab159e42d285b3f0",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE"
+      ],
+      "resolved_gav": "io.projectreactor.netty:reactor-netty-core:1.2.15",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/projectreactor/netty/reactor-netty-core/1.2.15/reactor-netty-core-1.2.15.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "reactor-netty-http-1.2.15.jar",
+      "sha256": "421c182184b0c7fa28ab4517a1103ffc79a4e265f2388641d84722c4577ffc6e",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE"
+      ],
+      "resolved_gav": "io.projectreactor.netty:reactor-netty-http:1.2.15",
+      "resolved_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/io/projectreactor/netty/reactor-netty-http/1.2.15/reactor-netty-http-1.2.15.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "slf4j-api-2.0.17.jar",
+      "sha256": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832",
+      "maven_metadata": [
+        {
+          "gav": "org.slf4j:slf4j-api:2.0.17",
+          "pom_licenses": []
+        }
+      ],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt"
+      ],
+      "resolved_gav": "org.slf4j:slf4j-api:2.0.17",
+      "resolved_pom_licenses": [
+        {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "snakeyaml-2.4.jar",
+      "sha256": "ef779af5d29a9dde8cc70ce0341f5c6f7735e23edff9685ceaa9d35359b7bb7f",
+      "maven_metadata": [
+        {
+          "gav": "org.yaml:snakeyaml:2.4",
+          "pom_licenses": [
+            {
+              "name": "Apache License, Version 2.0",
+              "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.yaml:snakeyaml:2.4",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-aop-6.2.16.jar",
+      "sha256": "2971f19ff56ec28a2833dbee3f5b8e9bce8a1015b18b2bef5ff070170d4b90f3",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-aop:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-aop/6.2.16/spring-aop-6.2.16.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-beans-6.2.16.jar",
+      "sha256": "6cc57daaffa4a66fc2293062d7056b6f9ec122c65721c4b02e03ec810d4708af",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-beans:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.16/spring-beans-6.2.16.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-boot-3.5.11.jar",
+      "sha256": "ebf6229eb151c8eaa398671cc130439248f48c309afde9dcc81b8acfaa0f5f9f",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/3.5.11/spring-boot-3.5.11.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-boot-actuator-3.5.11.jar",
+      "sha256": "f59b2fe37b663fc17d33c0bd093b366c857392851d24be16323b3b7626ff28ab",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-actuator:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator/3.5.11/spring-boot-actuator-3.5.11.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-boot-actuator-autoconfigure-3.5.11.jar",
+      "sha256": "7a30bd6c75553553e4e724f519d1e18bee6072da509ef0ebe70e20e469f9891c",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-actuator-autoconfigure:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator-autoconfigure/3.5.11/spring-boot-actuator-autoconfigure-3.5.11.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-boot-autoconfigure-3.5.11.jar",
+      "sha256": "1bfb60bb35836b72119335fc575a91dcc2984ba4f7214deebb4ee8e44eb51efa",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-autoconfigure:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-autoconfigure/3.5.11/spring-boot-autoconfigure-3.5.11.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-boot-configuration-metadata-3.5.11.jar",
+      "sha256": "bcb9f91db9144a9fbcc79356fad014bb579c38c27d9aaabb09a210a6e606896a",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-configuration-metadata:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-configuration-metadata/3.5.11/spring-boot-configuration-metadata-3.5.11.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-boot-jarmode-tools-3.5.11.jar",
+      "sha256": "c7f27e96aa51c7fd68460139069aa83b9c23a31c0b88a261c3b3cf0229585a8b",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-jarmode-tools:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0 (embedded license)",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "identity_source": "Spring Boot build plugin embedded jar, with explicit META-INF/LICENSE.txt and NOTICE.txt",
+      "embedded_license_header": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        https://www.apache.org/licenses/\n"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-boot-properties-migrator-3.5.11.jar",
+      "sha256": "513abe306319dad453d4eacc749fb079bcd1bcc4e67ef72d4f3daa78759f03b0",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt",
+        "META-INF/NOTICE.txt"
+      ],
+      "resolved_gav": "org.springframework.boot:spring-boot-properties-migrator:3.5.11",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-properties-migrator/3.5.11/spring-boot-properties-migrator-3.5.11.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-cloud-commons-4.3.1.jar",
+      "sha256": "28f1254162980f735c3f6ebaa52f7fdaae57ec361ced4a5d7457d5de72b86b12",
+      "maven_metadata": [
+        {
+          "gav": "org.springframework.cloud:spring-cloud-commons:4.3.1",
+          "pom_licenses": [
+            {
+              "name": "Apache License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.springframework.cloud:spring-cloud-commons:4.3.1",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/cloud/spring-cloud-commons/4.3.1/spring-cloud-commons-4.3.1.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-cloud-context-4.3.1.jar",
+      "sha256": "f6e35321d8fa0578ddf618717bb3ce82d95465499d96e3224abc3434975f3f82",
+      "maven_metadata": [
+        {
+          "gav": "org.springframework.cloud:spring-cloud-context:4.3.1",
+          "pom_licenses": [
+            {
+              "name": "Apache License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.springframework.cloud:spring-cloud-context:4.3.1",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/cloud/spring-cloud-context/4.3.1/spring-cloud-context-4.3.1.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-cloud-gateway-server-4.3.3.jar",
+      "sha256": "2ecf89dc0a0f10def99be763014c1e2ab9382c8b91d53bce82a6a339b0afac98",
+      "maven_metadata": [
+        {
+          "gav": "org.springframework.cloud:spring-cloud-gateway-server:4.3.3",
+          "pom_licenses": [
+            {
+              "name": "Apache License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.springframework.cloud:spring-cloud-gateway-server:4.3.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/cloud/spring-cloud-gateway-server/4.3.3/spring-cloud-gateway-server-4.3.3.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-cloud-gateway-server-webflux-4.3.3.jar",
+      "sha256": "3c2f627559d409f9e1c7beeed57dc74b106a92d05828fd96187ea1b649101da7",
+      "maven_metadata": [
+        {
+          "gav": "org.springframework.cloud:spring-cloud-gateway-server-webflux:4.3.3",
+          "pom_licenses": [
+            {
+              "name": "Apache License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.springframework.cloud:spring-cloud-gateway-server-webflux:4.3.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/cloud/spring-cloud-gateway-server-webflux/4.3.3/spring-cloud-gateway-server-webflux-4.3.3.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-cloud-starter-4.3.1.jar",
+      "sha256": "4deb20994c9949a1dae1c34e26a66ce7a3a7e8b6c060ed4aceeac944cbe14c37",
+      "maven_metadata": [
+        {
+          "gav": "org.springframework.cloud:spring-cloud-starter:4.3.1",
+          "pom_licenses": [
+            {
+              "name": "Apache License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.springframework.cloud:spring-cloud-starter:4.3.1",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/cloud/spring-cloud-starter/4.3.1/spring-cloud-starter-4.3.1.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-cloud-starter-gateway-server-webflux-4.3.3.jar",
+      "sha256": "54f28f41c837ae6a29cbec20e9e6b2574fcab6dcb8a561ef0d53ce5ef09e05c1",
+      "maven_metadata": [
+        {
+          "gav": "org.springframework.cloud:spring-cloud-starter-gateway-server-webflux:4.3.3",
+          "pom_licenses": [
+            {
+              "name": "Apache License, Version 2.0",
+              "url": "https://www.apache.org/licenses/LICENSE-2.0"
+            }
+          ]
+        }
+      ],
+      "embedded_license_notice_files": [],
+      "resolved_gav": "org.springframework.cloud:spring-cloud-starter-gateway-server-webflux:4.3.3",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/cloud/spring-cloud-starter-gateway-server-webflux/4.3.3/spring-cloud-starter-gateway-server-webflux-4.3.3.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-context-6.2.16.jar",
+      "sha256": "2e7feb5fd910cb4c77cf096c8dbb46701346e9a982b6aa60fb68b490966e4cb5",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-context:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.16/spring-context-6.2.16.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-core-6.2.16.jar",
+      "sha256": "da9b13d75d42d7dd4e6a3a5a16c9bd703cc4a489eaa5effb860d67957c3752c2",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-core:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.2.16/spring-core-6.2.16.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-expression-6.2.16.jar",
+      "sha256": "7e7ac47558ab9bc1077ebca196d9ec16ef44a5a0ac4eeaeb9e4342179a860028",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-expression:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-expression/6.2.16/spring-expression-6.2.16.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-jcl-6.2.16.jar",
+      "sha256": "944b76bfa74677ead2fcb70f6660d84260ae064fcbfb718c5270568b5907947c",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-jcl:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/6.2.16/spring-jcl-6.2.16.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-security-crypto-6.5.8.jar",
+      "sha256": "3b326b378a8d89d00c547a89fa98036be47ce889da1757b928fda208fb1a96a7",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE.txt"
+      ],
+      "resolved_gav": "org.springframework.security:spring-security-crypto:6.5.8",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-crypto/6.5.8/spring-security-crypto-6.5.8.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-web-6.2.16.jar",
+      "sha256": "ec5f1f3f288e4c91c88e9067b05dcff2b936721888a0c8026d3640738e263567",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-web:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-web/6.2.16/spring-web-6.2.16.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "spring-webflux-6.2.16.jar",
+      "sha256": "ddb665d1ac714c91b1c01a3261ca5ed45048ac578924efbfb39064ff50c0ec3b",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/notice.txt",
+        "META-INF/license.txt"
+      ],
+      "resolved_gav": "org.springframework:spring-webflux:6.2.16",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-webflux/6.2.16/spring-webflux-6.2.16.jar"
+    },
+    {
+      "module": "gateway-service",
+      "file": "tomcat-embed-el-10.1.52.jar",
+      "sha256": "cbb6ed2e5746215273027e8a8083a4e2472e28c0132491f1e772f8fea5a5e0ac",
+      "maven_metadata": [],
+      "embedded_license_notice_files": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "resolved_gav": "org.apache.tomcat.embed:tomcat-embed-el:10.1.52",
+      "resolved_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "artifact_repository_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-el/10.1.52/tomcat-embed-el-10.1.52.jar"
+    }
+  ],
+  "npm": [
+    {
+      "path": "node_modules/@babel/helper-string-parser",
+      "version": "7.29.20",
+      "resolved": "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.20.tgz",
+      "integrity": "sha512-sPRQqeKNPZPktD7DhGmytVyH0Ay2SSAMww5db18ElaHSYjeQAJU6sDteBQSNRK9lJyOMPReVD5AzsFDAE2vhew==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@babel/helper-validator-identifier",
+      "version": "7.29.20",
+      "resolved": "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.20.tgz",
+      "integrity": "sha512-k1kpe/n+l8pQW3pgxjRZQbnesfk1DSQpVV7pQ98VEe0EtK4LD79cFg576z6epzA/5WsKv5Gm866TD2tkH2+kvA==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@babel/parser",
+      "version": "7.29.21",
+      "resolved": "https://registry.npmjs.org/@babel/parser/-/parser-7.29.21.tgz",
+      "integrity": "sha512-PBD4t1z/yythmTKxpfqMBzoILri96GfWiGk/oB9N6D9dRdX+8MRgv7SWuS2JKGMgqzPv8OmCRjQndxa0y9km7Q==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@babel/types",
+      "version": "7.29.20",
+      "resolved": "https://registry.npmjs.org/@babel/types/-/types-7.29.20.tgz",
+      "integrity": "sha512-Ba/6lOf3owPUZdMZL2e28M8VRCJ9MTC8Kni0sIdTAneihvp+frPRIuVDBMktmpx2Wpk74ZH7OYQ+SZq+KN58Kg==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/aix-ppc64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/aix-ppc64/-/aix-ppc64-0.25.12.tgz",
+      "integrity": "sha512-Hhmwd6CInZ3dwpuGTF8fJG6yoWmsToE+vYgD4nytZVxcu1ulHpUQRAB1UJ8+N1Am3Mz4+xOByoQoSZf4D+CpkA==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/android-arm",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/android-arm/-/android-arm-0.25.12.tgz",
+      "integrity": "sha512-VJ+sKvNA/GE7Ccacc9Cha7bpS8nyzVv0jdVgwNDaR4gDMC/2TTRc33Ip8qrNYUcpkOHUT5OZ0bUcNNVZQ9RLlg==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/android-arm64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/android-arm64/-/android-arm64-0.25.12.tgz",
+      "integrity": "sha512-6AAmLG7zwD1Z159jCKPvAxZd4y/VTO0VkprYy+3N2FtJ8+BQWFXU+OxARIwA46c5tdD9SsKGZ/1ocqBS/gAKHg==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/android-x64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/android-x64/-/android-x64-0.25.12.tgz",
+      "integrity": "sha512-5jbb+2hhDHx5phYR2By8GTWEzn6I9UqR11Kwf22iKbNpYrsmRB18aX/9ivc5cabcUiAT/wM+YIZ6SG9QO6a8kg==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/darwin-arm64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.25.12.tgz",
+      "integrity": "sha512-N3zl+lxHCifgIlcMUP5016ESkeQjLj/959RxxNYIthIg+CQHInujFuXeWbWMgnTo4cp5XVHqFPmpyu9J65C1Yg==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/darwin-x64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/darwin-x64/-/darwin-x64-0.25.12.tgz",
+      "integrity": "sha512-HQ9ka4Kx21qHXwtlTUVbKJOAnmG1ipXhdWTmNXiPzPfWKpXqASVcWdnf2bnL73wgjNrFXAa3yYvBSd9pzfEIpA==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/freebsd-arm64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/freebsd-arm64/-/freebsd-arm64-0.25.12.tgz",
+      "integrity": "sha512-gA0Bx759+7Jve03K1S0vkOu5Lg/85dou3EseOGUes8flVOGxbhDDh/iZaoek11Y8mtyKPGF3vP8XhnkDEAmzeg==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/freebsd-x64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/freebsd-x64/-/freebsd-x64-0.25.12.tgz",
+      "integrity": "sha512-TGbO26Yw2xsHzxtbVFGEXBFH0FRAP7gtcPE7P5yP7wGy7cXK2oO7RyOhL5NLiqTlBh47XhmIUXuGciXEqYFfBQ==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/linux-arm",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-arm/-/linux-arm-0.25.12.tgz",
+      "integrity": "sha512-lPDGyC1JPDou8kGcywY0YILzWlhhnRjdof3UlcoqYmS9El818LLfJJc3PXXgZHrHCAKs/Z2SeZtDJr5MrkxtOw==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/linux-arm64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-arm64/-/linux-arm64-0.25.12.tgz",
+      "integrity": "sha512-8bwX7a8FghIgrupcxb4aUmYDLp8pX06rGh5HqDT7bB+8Rdells6mHvrFHHW2JAOPZUbnjUpKTLg6ECyzvas2AQ==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/linux-ia32",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-ia32/-/linux-ia32-0.25.12.tgz",
+      "integrity": "sha512-0y9KrdVnbMM2/vG8KfU0byhUN+EFCny9+8g202gYqSSVMonbsCfLjUO+rCci7pM0WBEtz+oK/PIwHkzxkyharA==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/linux-loong64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-loong64/-/linux-loong64-0.25.12.tgz",
+      "integrity": "sha512-h///Lr5a9rib/v1GGqXVGzjL4TMvVTv+s1DPoxQdz7l/AYv6LDSxdIwzxkrPW438oUXiDtwM10o9PmwS/6Z0Ng==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/linux-mips64el",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-mips64el/-/linux-mips64el-0.25.12.tgz",
+      "integrity": "sha512-iyRrM1Pzy9GFMDLsXn1iHUm18nhKnNMWscjmp4+hpafcZjrr2WbT//d20xaGljXDBYHqRcl8HnxbX6uaA/eGVw==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/linux-ppc64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-ppc64/-/linux-ppc64-0.25.12.tgz",
+      "integrity": "sha512-9meM/lRXxMi5PSUqEXRCtVjEZBGwB7P/D4yT8UG/mwIdze2aV4Vo6U5gD3+RsoHXKkHCfSxZKzmDssVlRj1QQA==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/linux-riscv64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-riscv64/-/linux-riscv64-0.25.12.tgz",
+      "integrity": "sha512-Zr7KR4hgKUpWAwb1f3o5ygT04MzqVrGEGXGLnj15YQDJErYu/BGg+wmFlIDOdJp0PmB0lLvxFIOXZgFRrdjR0w==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/linux-s390x",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-s390x/-/linux-s390x-0.25.12.tgz",
+      "integrity": "sha512-MsKncOcgTNvdtiISc/jZs/Zf8d0cl/t3gYWX8J9ubBnVOwlk65UIEEvgBORTiljloIWnBzLs4qhzPkJcitIzIg==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/linux-x64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.25.12.tgz",
+      "integrity": "sha512-uqZMTLr/zR/ed4jIGnwSLkaHmPjOjJvnm6TVVitAa08SLS9Z0VM8wIRx7gWbJB5/J54YuIMInDquWyYvQLZkgw==",
+      "dev": true,
+      "optional": true,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/netbsd-arm64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/netbsd-arm64/-/netbsd-arm64-0.25.12.tgz",
+      "integrity": "sha512-xXwcTq4GhRM7J9A8Gv5boanHhRa/Q9KLVmcyXHCTaM4wKfIpWkdXiMog/KsnxzJ0A1+nD+zoecuzqPmCRyBGjg==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/netbsd-x64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/netbsd-x64/-/netbsd-x64-0.25.12.tgz",
+      "integrity": "sha512-Ld5pTlzPy3YwGec4OuHh1aCVCRvOXdH8DgRjfDy/oumVovmuSzWfnSJg+VtakB9Cm0gxNO9BzWkj6mtO1FMXkQ==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/openbsd-arm64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/openbsd-arm64/-/openbsd-arm64-0.25.12.tgz",
+      "integrity": "sha512-fF96T6KsBo/pkQI950FARU9apGNTSlZGsv1jZBAlcLL1MLjLNIWPBkj5NlSz8aAzYKg+eNqknrUJ24QBybeR5A==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/openbsd-x64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/openbsd-x64/-/openbsd-x64-0.25.12.tgz",
+      "integrity": "sha512-MZyXUkZHjQxUvzK7rN8DJ3SRmrVrke8ZyRusHlP+kuwqTcfWLyqMOE3sScPPyeIXN/mDJIfGXvcMqCgYKekoQw==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/openharmony-arm64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/openharmony-arm64/-/openharmony-arm64-0.25.12.tgz",
+      "integrity": "sha512-rm0YWsqUSRrjncSXGA7Zv78Nbnw4XL6/dzr20cyrQf7ZmRcsovpcRBdhD43Nuk3y7XIoW2OxMVvwuRvk9XdASg==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/sunos-x64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/sunos-x64/-/sunos-x64-0.25.12.tgz",
+      "integrity": "sha512-3wGSCDyuTHQUzt0nV7bocDy72r2lI33QL3gkDNGkod22EsYl04sMf0qLb8luNKTOmgF/eDEDP5BFNwoBKH441w==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/win32-arm64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/win32-arm64/-/win32-arm64-0.25.12.tgz",
+      "integrity": "sha512-rMmLrur64A7+DKlnSuwqUdRKyd3UE7oPJZmnljqEptesKM8wx9J8gx5u0+9Pq0fQQW8vqeKebwNXdfOyP+8Bsg==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/win32-ia32",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/win32-ia32/-/win32-ia32-0.25.12.tgz",
+      "integrity": "sha512-HkqnmmBoCbCwxUKKNPBixiWDGCpQGVsrQfJoVGYLPT41XWF8lHuE5N6WhVia2n4o5QK5M4tYr21827fNhi4byQ==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@esbuild/win32-x64",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.25.12.tgz",
+      "integrity": "sha512-alJC0uCZpTFrSL0CCDjcgleBXPnCrEAhTBILpeAp7M/OFgoqtAetfBzX0xM00MUsVVPpVjlPuMbREqnZCXaTnA==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@jridgewell/sourcemap-codec",
+      "version": "1.6.0",
+      "resolved": "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz",
+      "integrity": "sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-android-arm-eabi",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-android-arm-eabi/-/rollup-android-arm-eabi-4.71.1.tgz",
+      "integrity": "sha512-fjrqCsxCK3mDnavo+hryrEbNpQFq2OzxPdYRPbJMnZ6462VKyv2Y+z8fWh/CZq+ET/vFmluDCRn8qkxt3ZpPUQ==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-android-arm64",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-android-arm64/-/rollup-android-arm64-4.71.1.tgz",
+      "integrity": "sha512-iKhyIycmVFTY0brmT7Ht/LzO4yUQQdKowWI7CXpjGXX4RmD7NpifO158LbEneDuOKVnjXCxbBahuNV/CG+oAdg==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-android-x64",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-android-x64/-/rollup-android-x64-4.71.1.tgz",
+      "integrity": "sha512-73+KsBIRg5Q7C8G88LV4kyj5ZNKBa7iUim2/GwcsH3rCUIlDQSORU9DfPvjx2NZhVB1fQBoTxrVOUigS3jcjiQ==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-darwin-arm64",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.71.1.tgz",
+      "integrity": "sha512-FHyAoBKingANmbD/b0Wjq9MxK4oy3x2j/0ewMthgyG06A44gb7h+BZIVw34hmSvlJdmjxYUWgHfqYSSzw6fqRQ==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-darwin-x64",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-darwin-x64/-/rollup-darwin-x64-4.71.1.tgz",
+      "integrity": "sha512-wliuy7lnWh/x108qibnsa/5uRLKSFUhglV9AKMl8yHCzTpINbj95QjfJXSzsWhrTQQj8mA82lBRukQazRxv3mA==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-freebsd-arm64",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-freebsd-arm64/-/rollup-freebsd-arm64-4.71.1.tgz",
+      "integrity": "sha512-/xJZcBAzP+H60LJ4OjZDvsGUoPsDvGgLsabetXTxyiE7uyPSFEM58A0wCQVIWCBL3093xqQ3WQ+m0tVl4PvdrA==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-freebsd-x64",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-freebsd-x64/-/rollup-freebsd-x64-4.71.1.tgz",
+      "integrity": "sha512-NteDe2ZJQTNr9zGYnHn/RleLshjjlMp0/aaz9T7PTAl3KnDRx42iSXWqRZrDwJds05y9W3XnaqDii8sox/GAVQ==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-arm-gnueabihf",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-arm-gnueabihf/-/rollup-linux-arm-gnueabihf-4.71.1.tgz",
+      "integrity": "sha512-b3Ac6ceH7MONNLygO0hFACEfm+t4hfquu3Qo9i+Bq34l0Gg1zffBdcut639wx4UhISLnzr+wAN3BmmsWSJcYXw==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-arm-musleabihf",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-arm-musleabihf/-/rollup-linux-arm-musleabihf-4.71.1.tgz",
+      "integrity": "sha512-ehe7bdOI3lF+t0A1MBfKmfJeB1MsA/+iu7NIGwijFRxfXHD018sfnpTSczhlejfeD5gor40jmgxveBdoaXxL4w==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-arm64-gnu",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-arm64-gnu/-/rollup-linux-arm64-gnu-4.71.1.tgz",
+      "integrity": "sha512-6Iwen4xKerrzWHUwwyxIERx8YiPce3KXD0buLNrhyx+ErEFBXS7B/c3sMA5q6C2LBy+Qh3G7SgN7wbWgN5QiOQ==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-arm64-musl",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-arm64-musl/-/rollup-linux-arm64-musl-4.71.1.tgz",
+      "integrity": "sha512-NA+pAfbiFwYlME7qE/BHKWht7/y3wCxpkwSmiJ5OW2+Ofux2hY0smWbSye42Dby8CggXHIDzghUfcI3cvjtSbg==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-loong64-gnu",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-loong64-gnu/-/rollup-linux-loong64-gnu-4.71.1.tgz",
+      "integrity": "sha512-uJxkfNn9TprNzxdvn1E/0oaYzpAkeu9EfIGK6wsAiZj13Xc0neV3/pyBfGkXfF/Ay+le7qBjfhSMVk/V15X9Xw==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-loong64-musl",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-loong64-musl/-/rollup-linux-loong64-musl-4.71.1.tgz",
+      "integrity": "sha512-Tzs+MKtKCwKcHLw1Sd3iRJxK3Lb2dqjbkhA2BPvTjph/UvRBhUwqOjo3hzLxT7j2gh87f1G72JGP0kD6x4KH6w==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-ppc64-gnu",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-ppc64-gnu/-/rollup-linux-ppc64-gnu-4.71.1.tgz",
+      "integrity": "sha512-b8RrQWKF917qd6tiViqEiIJcEEKHKEoHhaErAwgCdyifYRmAZLG/FWyYGyTas0h6Q1lrU1OuSXqQLL1AzY544g==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-ppc64-musl",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-ppc64-musl/-/rollup-linux-ppc64-musl-4.71.1.tgz",
+      "integrity": "sha512-VVndaQZhb1ZSOuh/GeHqyRVJJ+ThYkLfY+drKgOuN6cMo1HTBcbLp5o5QiOXcIA87OpcHqqSLJjhOwKXaDSPVw==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-riscv64-gnu",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-riscv64-gnu/-/rollup-linux-riscv64-gnu-4.71.1.tgz",
+      "integrity": "sha512-LehnrnI6x2L3afZPZltECU5TBDLR8SDqJ9HcgC2C9dsdDUZsaQUhcMiihSt0c13NLSmhStgA7ENT/jn1nMG8Kw==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-riscv64-musl",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-riscv64-musl/-/rollup-linux-riscv64-musl-4.71.1.tgz",
+      "integrity": "sha512-20fj2AMKQkY20lD4aS12UndiHHAoruJLRPzeGWAOjXWC7OAMNpXkC3Q1bX9vc2KaoHY7z9URHY0lahp5PEGBTg==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-s390x-gnu",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-s390x-gnu/-/rollup-linux-s390x-gnu-4.71.1.tgz",
+      "integrity": "sha512-HyuWTKxamkXkIsl3tubGd+lrxr3popiJ3v96hYBCHLPTbwGymjVD4d/TC5I6K61R9nxX74L92heFu0lub0s6uA==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-x64-gnu",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.71.1.tgz",
+      "integrity": "sha512-fY3Xg/5OXMbBVGsVkXfHE5qrVeKOFX02+VXhrU0mYXO2583c4cXYaXYpFLuhNFmuXt2xjff074Vwptb3SrojVg==",
+      "dev": true,
+      "optional": true,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-x64-musl",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-x64-musl/-/rollup-linux-x64-musl-4.71.1.tgz",
+      "integrity": "sha512-XnU6zgMUGg/Wz17ByU7nvBv2ZZ+ckf4dbjlNHf6VoQGOq/B3/w27KOCE9tAHNdnmV79YnfNpxQc1f8bq34k3Ow==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-openbsd-x64",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-openbsd-x64/-/rollup-openbsd-x64-4.71.1.tgz",
+      "integrity": "sha512-zXNu7ZFZpjvGblDH2urAm9Ued6wgY7lULgJ6iQQXljIuT96MkR7aouORtKhq873VWoNwzEMfIA3l2aD9fKSJPQ==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-openharmony-arm64",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-openharmony-arm64/-/rollup-openharmony-arm64-4.71.1.tgz",
+      "integrity": "sha512-qOCv9tnXy1SMLkojF1h4hLTZB02CorS3mKzN+a7/q5g7iqZBdVTXzlDk/6yPzvJdaMmamRGLnc+O5kx9ulmcPQ==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-win32-arm64-msvc",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-win32-arm64-msvc/-/rollup-win32-arm64-msvc-4.71.1.tgz",
+      "integrity": "sha512-VDXSfAHbFtFCVAUSxktlj5fjQEjoEfyp4+waR1t/AGV71hJrm/EFT2q2GwExhS7MZ7nFljMPZnld/WBTKBXePQ==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-win32-ia32-msvc",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-win32-ia32-msvc/-/rollup-win32-ia32-msvc-4.71.1.tgz",
+      "integrity": "sha512-auU34+gvKT+xKM3Z82q3wpBgQwVsD+XGKt7A66tuLZ126vcmrEDHEKK8ml3OOTGai9bnuqcg8z2jngv9e9nSHw==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-win32-x64-gnu",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.71.1.tgz",
+      "integrity": "sha512-1/uH2o6WnCEvlNDy58H1bxR6MCFECfBxKPTenBgnVoG5EhC15xjsRYiDri+lnZXdxLMNJ2pSEDH85tML5S9WAA==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-win32-x64-msvc",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.71.1.tgz",
+      "integrity": "sha512-YYcodNoko0rmfbnCZIy5m9TXIHNy1c5AxtQBANLZqvUQCVY5EmV4rZNQes15IIk/xJg9ISV0FVie4IzdWTOe8Q==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@types/estree",
+      "version": "1.0.11",
+      "resolved": "https://registry.npmjs.org/@types/estree/-/estree-1.0.11.tgz",
+      "integrity": "sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@types/node",
+      "version": "22.13.14",
+      "resolved": "https://registry.npmjs.org/@types/node/-/node-22.13.14.tgz",
+      "integrity": "sha512-Zs/Ollc1SJ8nKUAgc7ivOEdIBM8JAKgrqqUYi2J997JuKO7/tpQC+WCetQ1sypiKCQWHdvdg9wBNpUPEWZae7w==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@vitejs/plugin-vue",
+      "version": "5.2.3",
+      "resolved": "https://registry.npmjs.org/@vitejs/plugin-vue/-/plugin-vue-5.2.3.tgz",
+      "integrity": "sha512-IYSLEQj4LgZZuoVpdSUCw3dIynTWQgPlaRP6iAvMle4My0HdYwr5g5wQAfwOeHQBmYwEkqF70nRpSilr6PoUDg==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@volar/language-core",
+      "version": "2.4.36",
+      "resolved": "https://registry.npmjs.org/@volar/language-core/-/language-core-2.4.36.tgz",
+      "integrity": "sha512-px5Bgk9lEeYJpnEsn86A1Rtz/KWzA0j+J/BbHOOdHlEH6N6nIxE9qvCO21STTjJ5neL9GmKYthAMjfeboil1Sw==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@volar/language-service",
+      "version": "2.4.36",
+      "resolved": "https://registry.npmjs.org/@volar/language-service/-/language-service-2.4.36.tgz",
+      "integrity": "sha512-h8+7/BzMww3CDcG+fZPTAtQmnzPElYFpjRu0GlAB+Y2ASe7+8VVZ6vvCjQsuwio6KpeD1h4LgZZxUJoVlPf3Yw==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@volar/source-map",
+      "version": "2.4.36",
+      "resolved": "https://registry.npmjs.org/@volar/source-map/-/source-map-2.4.36.tgz",
+      "integrity": "sha512-Guja5M9n2UXgzLOpWHKAW9e7396Sl9HEcl8a0YzCA+uLuugTb1eR4MRDMkKxOF87eocotWxk/luxkbeJ6eguZQ==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@volar/typescript",
+      "version": "2.4.36",
+      "resolved": "https://registry.npmjs.org/@volar/typescript/-/typescript-2.4.36.tgz",
+      "integrity": "sha512-MZWPEOwz8KUWr3aNZmTtnQ5GFtyiDLi09I9nbCRC4hH2RnNhskI07iTjSTOxTGdNXE95wKrxLyqijb98EVrfOw==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@vue/compiler-core",
+      "version": "3.5.13",
+      "resolved": "https://registry.npmjs.org/@vue/compiler-core/-/compiler-core-3.5.13.tgz",
+      "integrity": "sha512-oOdAkwqUfW1WqpwSYJce06wvt6HljgY3fGeM9NcVA1HaYOij3mZG9Rkysn0OHuyUAGMbEbARIpsG+LPVlBJ5/Q==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@vue/compiler-dom",
+      "version": "3.5.13",
+      "resolved": "https://registry.npmjs.org/@vue/compiler-dom/-/compiler-dom-3.5.13.tgz",
+      "integrity": "sha512-ZOJ46sMOKUjO3e94wPdCzQ6P1Lx/vhp2RSvfaab88Ajexs0AHeV0uasYhi99WPaogmBlRHNRuly8xV75cNTMDA==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@vue/compiler-sfc",
+      "version": "3.5.13",
+      "resolved": "https://registry.npmjs.org/@vue/compiler-sfc/-/compiler-sfc-3.5.13.tgz",
+      "integrity": "sha512-6VdaljMpD82w6c2749Zhf5T9u5uLBWKnVue6XWxprDobftnletJ8+oel7sexFfM3qIxNmVE7LSFGTpv6obNyaQ==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@vue/compiler-ssr",
+      "version": "3.5.13",
+      "resolved": "https://registry.npmjs.org/@vue/compiler-ssr/-/compiler-ssr-3.5.13.tgz",
+      "integrity": "sha512-wMH6vrYHxQl/IybKJagqbquvxpWCuVYpoUJfCqFZwa/JY1GdATAQ+TgVtgrwwMZ0D07QhA99rs/EAAWfvG6KpA==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@vue/compiler-vue2",
+      "version": "2.7.16",
+      "resolved": "https://registry.npmjs.org/@vue/compiler-vue2/-/compiler-vue2-2.7.16.tgz",
+      "integrity": "sha512-qYC3Psj9S/mfu9uVi5WvNZIzq+xnXMhOwbTFKKDD7b1lhpnn71jXSFdTQ+WsIEk0ONCd7VV2IMm7ONl6tbQ86A==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@vue/language-core",
+      "version": "2.2.8",
+      "resolved": "https://registry.npmjs.org/@vue/language-core/-/language-core-2.2.8.tgz",
+      "integrity": "sha512-rrzB0wPGBvcwaSNRriVWdNAbHQWSf0NlGqgKHK5mEkXpefjUlVRP62u03KvwZpvKVjRnBIQ/Lwre+Mx9N6juUQ==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@vue/reactivity",
+      "version": "3.5.13",
+      "resolved": "https://registry.npmjs.org/@vue/reactivity/-/reactivity-3.5.13.tgz",
+      "integrity": "sha512-NaCwtw8o48B9I6L1zl2p41OHo/2Z4wqYGGIK1Khu5T7yxrn+ATOixn/Udn2m+6kZKB/J7cuT9DbWWhRxqixACg==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@vue/runtime-core",
+      "version": "3.5.13",
+      "resolved": "https://registry.npmjs.org/@vue/runtime-core/-/runtime-core-3.5.13.tgz",
+      "integrity": "sha512-Fj4YRQ3Az0WTZw1sFe+QDb0aXCerigEpw418pw1HBUKFtnQHWzwojaukAs2X/c9DQz4MQ4bsXTGlcpGxU/RCIw==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@vue/runtime-dom",
+      "version": "3.5.13",
+      "resolved": "https://registry.npmjs.org/@vue/runtime-dom/-/runtime-dom-3.5.13.tgz",
+      "integrity": "sha512-dLaj94s93NYLqjLiyFzVs9X6dWhTdAlEAciC3Moq7gzAc13VJUdCnjjRurNM6uTLFATRHexHCTu/Xp3eW6yoog==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@vue/server-renderer",
+      "version": "3.5.13",
+      "resolved": "https://registry.npmjs.org/@vue/server-renderer/-/server-renderer-3.5.13.tgz",
+      "integrity": "sha512-wAi4IRJV/2SAW3htkTlB+dHeRmpTiVIK1OGLWV1yeStVSebSQQOwGwIq0D3ZIoBj2C2qpgz5+vX9iEBkTdk5YA==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/@vue/shared",
+      "version": "3.5.13",
+      "resolved": "https://registry.npmjs.org/@vue/shared/-/shared-3.5.13.tgz",
+      "integrity": "sha512-/hnE/qP5ZoGpol0a5mDi45bOd7t3tjYJBjsgCsivow7D48cJeV5l05RD82lPqi7gRiphZM37rnhW1l6ZoCNNnQ==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/alien-signals",
+      "version": "1.0.13",
+      "resolved": "https://registry.npmjs.org/alien-signals/-/alien-signals-1.0.13.tgz",
+      "integrity": "sha512-OGj9yyTnJEttvzhTUWuscOvtqxq5vrhF7vL9oS0xJ2mK0ItPYP1/y+vCFebfxoEyAz0++1AIwJ5CMr+Fk3nDmg==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/balanced-match",
+      "version": "1.0.2",
+      "resolved": "https://registry.npmjs.org/balanced-match/-/balanced-match-1.0.2.tgz",
+      "integrity": "sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/brace-expansion",
+      "version": "2.1.8",
+      "resolved": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-2.1.8.tgz",
+      "integrity": "sha512-BnlDzDYQoplTsZSvPi86CNzmbcb07X8ufR8fk1zivaiEJlXJkiq1MQyDCVmlWcsWbj6aWXqHnrwwevbrm/Saig==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/csstype",
+      "version": "3.2.4",
+      "resolved": "https://registry.npmjs.org/csstype/-/csstype-3.2.4.tgz",
+      "integrity": "sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/de-indent",
+      "version": "1.0.2",
+      "resolved": "https://registry.npmjs.org/de-indent/-/de-indent-1.0.2.tgz",
+      "integrity": "sha512-e/1zu3xH5MQryN2zdVaF0OrdNLUbvWxzMbi+iNA6Bky7l1RoP8a2fIbRocyHclXt/arDrrR6lL3TqFD9pMQTsg==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/entities",
+      "version": "4.5.0",
+      "resolved": "https://registry.npmjs.org/entities/-/entities-4.5.0.tgz",
+      "integrity": "sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "BSD-2-Clause"
+    },
+    {
+      "path": "node_modules/esbuild",
+      "version": "0.25.12",
+      "resolved": "https://registry.npmjs.org/esbuild/-/esbuild-0.25.12.tgz",
+      "integrity": "sha512-bbPBYYrtZbkt6Os6FiTLCTFxvq4tt3JKall1vRwshA3fdVztsLAatFaZobhkBC8/BrPetoa0oksYoKXoG4ryJg==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/estree-walker",
+      "version": "2.0.2",
+      "resolved": "https://registry.npmjs.org/estree-walker/-/estree-walker-2.0.2.tgz",
+      "integrity": "sha512-Rfkk/Mp/DL7JVje3u18FxFujQlTNR2q6QfMSMB7AvCBx91NGj/ba3kCfza0f6dVDbw7YlRf/nDrn7pQrCCyQ/w==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/fsevents",
+      "version": "2.3.3",
+      "resolved": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz",
+      "integrity": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==",
+      "dev": true,
+      "optional": true,
+      "installed": false,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/he",
+      "version": "1.2.0",
+      "resolved": "https://registry.npmjs.org/he/-/he-1.2.0.tgz",
+      "integrity": "sha512-F/1DnUGPopORZi0ni+CvrCgHQ5FyEAHRLSApuYWMmrbSwoN2Mn/7k+Gl38gJnR7yyDZk6WLXwiGod1JOWNDKGw==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/magic-string",
+      "version": "0.30.21",
+      "resolved": "https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz",
+      "integrity": "sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/minimatch",
+      "version": "9.0.9",
+      "resolved": "https://registry.npmjs.org/minimatch/-/minimatch-9.0.9.tgz",
+      "integrity": "sha512-OBwBN9AL4dqmETlpS2zasx+vTeWclWzkblfZk7KTA5j3jeOONz/tRCnZomUyvNg83wL5Zv9Ss6HMJXAgL8R2Yg==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "ISC"
+    },
+    {
+      "path": "node_modules/muggle-string",
+      "version": "0.4.1",
+      "resolved": "https://registry.npmjs.org/muggle-string/-/muggle-string-0.4.1.tgz",
+      "integrity": "sha512-VNTrAak/KhO2i8dqqnqnAHOa3cYBwXEZe9h+D5h/1ZqFSTEFHdM65lR7RoIqq3tBBYavsOXV84NoHXZ0AkPyqQ==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/nanoid",
+      "version": "3.3.20",
+      "resolved": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz",
+      "integrity": "sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/path-browserify",
+      "version": "1.0.1",
+      "resolved": "https://registry.npmjs.org/path-browserify/-/path-browserify-1.0.1.tgz",
+      "integrity": "sha512-b7uo2UCUOYZcnF/3ID0lulOJi/bafxa1xPe7ZPsammBSpjSWQkjNxlt635YGS2MiR9GjvuXCtz2emr3jbsz98g==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/picocolors",
+      "version": "1.1.1",
+      "resolved": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
+      "integrity": "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "ISC"
+    },
+    {
+      "path": "node_modules/postcss",
+      "version": "8.5.35",
+      "resolved": "https://registry.npmjs.org/postcss/-/postcss-8.5.35.tgz",
+      "integrity": "sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/rollup",
+      "version": "4.71.1",
+      "resolved": "https://registry.npmjs.org/rollup/-/rollup-4.71.1.tgz",
+      "integrity": "sha512-5Wu/klxqKQmw8Nm0fihfD8bLQjvHMxaqp1sfJlfWg1mMkKpHcvxeBte2r3Jl1H9Dedm+BheVRtF6Arfsy0+0AQ==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/source-map-js",
+      "version": "1.3.0",
+      "resolved": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.3.0.tgz",
+      "integrity": "sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "BSD-3-Clause"
+    },
+    {
+      "path": "node_modules/typescript",
+      "version": "5.7.3",
+      "resolved": "https://registry.npmjs.org/typescript/-/typescript-5.7.3.tgz",
+      "integrity": "sha512-84MVSjMEHP+FQRPy3pX9sTVV/INIex71s9TL2Gm5FG/WG1SqXeKyZ0k7/blY/4FdOzI12CBy1vGc4og/eus0fw==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "node_modules/undici-types",
+      "version": "6.20.0",
+      "resolved": "https://registry.npmjs.org/undici-types/-/undici-types-6.20.0.tgz",
+      "integrity": "sha512-Ny6QZ2Nju20vw1SRHe3d9jVu6gJ+4e3+MMpqu7pqE5HT6WsTSlce++GQmK5UXS8mzV8DSYHrQH+Xrf2jVcuKNg==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/vite",
+      "version": "6.2.5",
+      "resolved": "https://registry.npmjs.org/vite/-/vite-6.2.5.tgz",
+      "integrity": "sha512-j023J/hCAa4pRIUH6J9HemwYfjB5llR2Ps0CWeikOtdR8+pAURAk0DoJC5/mm9kd+UgdnIy7d6HE4EAvlYhPhA==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/vscode-jsonrpc",
+      "version": "10.0.2",
+      "resolved": "https://registry.npmjs.org/vscode-jsonrpc/-/vscode-jsonrpc-10.0.2.tgz",
+      "integrity": "sha512-U6K7wa1t8jTZf7eoHJLKSNdHE0oi9r/+/4TSXWPSLQ2FSQVMYLR5TvzQHrYjwW/lLjq0eTm+pi8vWz4jSV7o4w==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/vscode-languageserver-protocol",
+      "version": "3.18.7",
+      "resolved": "https://registry.npmjs.org/vscode-languageserver-protocol/-/vscode-languageserver-protocol-3.18.7.tgz",
+      "integrity": "sha512-5oItSZDTTehe0zXzwJCFUMso6RfUb2FWVTFfQxAesV3nTbkY1hjW3O6q8872M9TACEXFcALaU5xU37sGudYI8g==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/vscode-languageserver-textdocument",
+      "version": "1.0.16",
+      "resolved": "https://registry.npmjs.org/vscode-languageserver-textdocument/-/vscode-languageserver-textdocument-1.0.16.tgz",
+      "integrity": "sha512-qeNEuOi9a3qkqRf7Gfez2WL2VwlBTLCNekHBGO9kxPVUp9XuY15yfTJ9jwvOwKI0I2MhUUfZq95NSp+LK1CLQg==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/vscode-languageserver-types",
+      "version": "3.18.6",
+      "resolved": "https://registry.npmjs.org/vscode-languageserver-types/-/vscode-languageserver-types-3.18.6.tgz",
+      "integrity": "sha512-DEDtik4YupS+nOg4JxqJ2H5ec/m4tTD9a5mGcBVGYkQKZQo1AIF3ZToiP8+A0kUzyhyqX5dMnPDEnhtmzts7GA==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/vscode-uri",
+      "version": "3.2.0",
+      "resolved": "https://registry.npmjs.org/vscode-uri/-/vscode-uri-3.2.0.tgz",
+      "integrity": "sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/vue",
+      "version": "3.5.13",
+      "resolved": "https://registry.npmjs.org/vue/-/vue-3.5.13.tgz",
+      "integrity": "sha512-wmeiSMxkZCSc+PM2w2VRsOYAZC8GdipNFRTsLSfodVqI9mbejKeXEGr8SckuLnrQPGe3oJN5c3K0vpoU9q/wCQ==",
+      "dev": false,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    },
+    {
+      "path": "node_modules/vue-tsc",
+      "version": "2.2.8",
+      "resolved": "https://registry.npmjs.org/vue-tsc/-/vue-tsc-2.2.8.tgz",
+      "integrity": "sha512-jBYKBNFADTN+L+MdesNX/TB3XuDSyaWynKMDgR+yCSln0GQ9Tfb7JS2lr46s2LiFUT1WsmfWsSvIElyxzOPqcQ==",
+      "dev": true,
+      "optional": false,
+      "installed": true,
+      "license": "MIT"
+    }
+  ]
+}

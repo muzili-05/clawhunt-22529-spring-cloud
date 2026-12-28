@@ -1,0 +1,3 @@
+$ python verifier/verify_ui.py --baseline-only --chromium /tmp/chromium --evidence evidence/initial
+PASS initial desktop catalog rendered at real entry point
+ALL REQUESTED UI CHECKS PASSED

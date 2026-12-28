@@ -1,0 +1,6 @@
+$ python verifier/verify_api.py
+PASS baseline catalog, fixture and date separation
+PASS booking persistence, cross-client occupancy and conflict
+PASS invalid date/slot, missing fields and unknown device
+PASS concurrent conflicting requests: exactly one success
+ALL REQUESTED API CHECKS PASSED

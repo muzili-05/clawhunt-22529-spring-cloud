@@ -1,0 +1,8 @@
+$ CATALOG_PORT=18081 BOOKING_PORT=18082 GATEWAY_PORT=18080 WEB_PORT=15173 ./reference/run-local.sh
+{"data": [{"id": "microscope-01", "name": "Microscope", "slots": [{"time": "09:00", "available": false}, {"time": "10:00", "available": true}, {"time": "11:00", "available": true}, {"time": "14:00", "available": true}]}, {"id": "oscilloscope-01", "name": "Oscilloscope", "slots": [{"time": "09:00", "available": true}, {"time": "10:00", "available": true}, {"time": "11:00", "available": true}, {"time": "14:00", "available": true}]}, {"id": "laser-01", "name": "Optics training kit", "slots": [{"time": "09:00", "available": true}, {"time": "10:00", "available": true}, {"time": "11:00", "available": true}, {"time": "14:00", "available": true}]}]}
+{"data":[{"id":"seed-microscope-01","deviceId":"microscope-01","date":"2030-05-10","slot":"09:00"}]}
+/proc/net/tcp LISTEN 0100007F:15173
+/proc/net/tcp6 LISTEN 0000000000000000FFFF00000100007F:18081
+/proc/net/tcp6 LISTEN 0000000000000000FFFF00000100007F:18080
+/proc/net/tcp6 LISTEN 0000000000000000FFFF00000100007F:18082
+PASS: reference native startup, fixture GET, loopback-only binding, and child cleanup

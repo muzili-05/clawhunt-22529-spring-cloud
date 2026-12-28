@@ -1,0 +1,8 @@
+
+GET initial UI proxy availability:
+{"data":[{"id":"microscope-01","name":"Microscope","slots":[{"time":"09:00","available":false},{"time":"10:00","available":true},{"time":"11:00","available":true},{"time":"14:00","available":true}]},{"id":"oscilloscope-01","name":"Oscilloscope","slots":[{"time":"09:00","available":true},{"time":"10:00","available":true},{"time":"11:00","available":true},{"time":"14:00","available":true}]},{"id":"laser-01","name":"Optics training kit","slots":[{"time":"09:00","available":true},{"time":"10:00","available":true},{"time":"11:00","available":true},{"time":"14:00","available":true}]}]}
+GET initial reservations:
+{"data":[{"id":"seed-microscope-01","deviceId":"microscope-01","date":"2030-05-10","slot":"09:00"}]}
+POST initial expected unfinished feature response:
+{"timestamp":"2026-12-28T10:24:25.137+00:00","status":501,"error":"Not Implemented","path":"/api/reservations"}
+HTTP 501

@@ -1,0 +1,25 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.11)
+
+2026-12-28T02:24:33.153-08:00  INFO 11 --- [catalog-service] [           main] o.e.lab.catalog.CatalogApplication       : Starting CatalogApplication v1.0.0 using Java 17.0.21.1 with PID 11 (<workspace>/initial/catalog-service/target/catalog-service-1.0.0.jar started by agent in <workspace>/initial)
+2026-12-28T02:24:33.160-08:00  INFO 11 --- [catalog-service] [           main] o.e.lab.catalog.CatalogApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-28T02:24:34.743-08:00  INFO 11 --- [catalog-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-12-28T02:24:34.762-08:00  INFO 11 --- [catalog-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-28T02:24:34.763-08:00  INFO 11 --- [catalog-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-12-28T02:24:34.801-08:00  INFO 11 --- [catalog-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-28T02:24:34.803-08:00  INFO 11 --- [catalog-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1557 ms
+2026-12-28T02:24:35.436-08:00  INFO 11 --- [catalog-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-28T02:24:35.508-08:00  INFO 11 --- [catalog-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-12-28T02:24:35.530-08:00  INFO 11 --- [catalog-service] [           main] o.e.lab.catalog.CatalogApplication       : Started CatalogApplication in 3.032 seconds (process running for 3.528)
+2026-12-28T02:24:36.285-08:00  INFO 11 --- [catalog-service] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-28T02:24:36.286-08:00  INFO 11 --- [catalog-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-28T02:24:36.288-08:00  INFO 11 --- [catalog-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-28T02:24:52.876-08:00  INFO 11 --- [catalog-service] [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-28T02:24:52.892-08:00  INFO 11 --- [catalog-service] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete

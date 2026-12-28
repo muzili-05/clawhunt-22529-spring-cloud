@@ -1,0 +1,30 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.11)
+
+2026-12-28T02:26:06.679-08:00  INFO 467 --- [booking-service] [           main] o.e.lab.booking.BookingApplication       : Starting BookingApplication v1.0.0 using Java 17.0.21.1 with PID 467 (<variant workspace>/fake-success/booking-service/target/booking-service-1.0.0.jar started by agent in <variant workspace>/fake-success)
+2026-12-28T02:26:06.687-08:00  INFO 467 --- [booking-service] [           main] o.e.lab.booking.BookingApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-28T02:26:09.470-08:00  INFO 467 --- [booking-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-12-28T02:26:09.488-08:00  INFO 467 --- [booking-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-28T02:26:09.488-08:00  INFO 467 --- [booking-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-12-28T02:26:09.526-08:00  INFO 467 --- [booking-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-28T02:26:09.528-08:00  INFO 467 --- [booking-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2779 ms
+2026-12-28T02:26:09.878-08:00  INFO 467 --- [booking-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-28T02:26:10.131-08:00  INFO 467 --- [booking-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:lab user=SA
+2026-12-28T02:26:10.134-08:00  INFO 467 --- [booking-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-28T02:26:10.717-08:00  INFO 467 --- [booking-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-28T02:26:10.801-08:00  INFO 467 --- [booking-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2026-12-28T02:26:10.818-08:00  INFO 467 --- [booking-service] [           main] o.e.lab.booking.BookingApplication       : Started BookingApplication in 4.786 seconds (process running for 5.423)
+2026-12-28T02:26:11.653-08:00  INFO 467 --- [booking-service] [nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-28T02:26:11.655-08:00  INFO 467 --- [booking-service] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-28T02:26:11.658-08:00  INFO 467 --- [booking-service] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-28T02:26:33.098-08:00  INFO 467 --- [booking-service] [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-28T02:26:33.103-08:00  INFO 467 --- [booking-service] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-12-28T02:26:33.110-08:00  INFO 467 --- [booking-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-28T02:26:33.114-08:00  INFO 467 --- [booking-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

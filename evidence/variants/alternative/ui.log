@@ -1,0 +1,5 @@
+$ python verifier/verify_ui.py --chromium /tmp/chromium
+PASS genuine mobile and desktop booking; independent-context refresh sees occupancy; mobile width
+PASS stale selection conflict and occupancy refresh
+PASS network failure retains selection; actual retry succeeds
+ALL REQUESTED UI CHECKS PASSED
