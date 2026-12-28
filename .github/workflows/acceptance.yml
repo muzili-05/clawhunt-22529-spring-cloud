@@ -35,6 +35,12 @@ jobs:
           set -e
           test "$rc" -ne 0 || { echo 'ERROR: incomplete starter unexpectedly passed'; exit 1; }
           grep -q 'Expected 201/data reservation' ci-evidence/initial-full-expected-failure.log
+          set +e
+          python verifier/verify_ui.py --evidence ci-evidence/initial-full 2>&1 | tee ci-evidence/initial-full-ui-expected-failure.log
+          rc=${PIPESTATUS[0]}
+          set -e
+          test "$rc" -ne 0 || { echo 'ERROR: starter unexpectedly passed full UI'; exit 1; }
+          grep -Eq 'Mobile horizontal overflow|Mobile control outside usable viewport' ci-evidence/initial-full-ui-expected-failure.log
           docker compose -p lab-initial -f initial/compose.yaml logs --no-color >ci-evidence/initial-services.log
           docker compose -p lab-initial -f initial/compose.yaml down
       - name: Reference workspace build, functional and browser verification
@@ -44,16 +50,65 @@ jobs:
           python verifier/verify_api.py 2>&1 | tee ci-evidence/reference-api.log
           python verifier/verify_ui.py --evidence ci-evidence/reference 2>&1 | tee ci-evidence/reference-ui.log
           docker compose -p lab-reference -f reference/compose.yaml logs --no-color >ci-evidence/reference-services.log
+          docker compose -p lab-reference -f reference/compose.yaml ps -a >ci-evidence/reference-compose-ps.log
+          for id in $(docker compose -p lab-reference -f reference/compose.yaml ps -aq); do
+            docker inspect --format '{{.Name}} {{json .State.Health}}' "$id"
+          done >ci-evidence/reference-health.log
+          docker compose -p lab-reference -f reference/compose.yaml down
+      - name: Independent negative and alternative variants
+        run: |
+          set -euo pipefail
+          for kind in desktop-only fake-success missing-confirmation fake-refresh alternative; do
+            workspace="$RUNNER_TEMP/lab-$kind"
+            evidence="$GITHUB_WORKSPACE/ci-evidence/variants/$kind"
+            mkdir -p "$evidence"
+            python verifier/make_variant.py "$kind" --out "$workspace" | tee "$evidence/generation.log"
+            (
+              project="lab-$kind"
+              compose_file="$workspace/compose.yaml"
+              cleanup_variant(){
+                docker compose -p "$project" -f "$compose_file" logs --no-color >"$evidence/services.log" 2>&1 || true
+                docker compose -p "$project" -f "$compose_file" down >>"$evidence/cleanup.log" 2>&1 || true
+              }
+              trap cleanup_variant EXIT
+              docker compose -p "$project" -f "$compose_file" up --build --wait 2>&1 | tee "$evidence/compose.log"
+              if [ "$kind" = alternative ]; then
+                python verifier/verify_api.py 2>&1 | tee "$evidence/api.log"
+                python verifier/verify_ui.py --evidence "$evidence" 2>&1 | tee "$evidence/ui.log"
+              else
+                set +e
+                python verifier/verify_ui.py --evidence "$evidence" 2>&1 | tee "$evidence/ui-expected-failure.log"
+                rc=${PIPESTATUS[0]}
+                set -e
+                test "$rc" -ne 0 || { echo "ERROR: $kind passed"; exit 1; }
+                # Require evidence of the intended defect, not arbitrary failure.
+                grep -q 'PASS desktop catalog, reservation list and date regression' "$evidence/ui-expected-failure.log"
+                case "$kind" in
+                  desktop-only)
+                    grep -Eq 'Locator expected to be visible|Mobile horizontal overflow|Mobile control outside usable viewport' "$evidence/ui-expected-failure.log" ;;
+                  fake-success)
+                    grep -q 'verify_book' "$evidence/ui-expected-failure.log"
+                    grep -Eq 'waiting for event "response"|Timeout.*response' "$evidence/ui-expected-failure.log" ;;
+                  missing-confirmation)
+                    grep -q 'expect(success).to_be_visible' "$evidence/ui-expected-failure.log" ;;
+                  fake-refresh)
+                    grep -q 'PASS genuine mobile and desktop booking' "$evidence/ui-expected-failure.log"
+                    grep -Eq 'waiting for event "response"|Timeout.*response' "$evidence/ui-expected-failure.log" ;;
+                esac
+                echo "PASS: correctly rejected $kind (exit $rc)" | tee "$evidence/verdict.log"
+              fi
+            )
+          done
       - name: Record container diagnostics before cleanup
         if: always()
         run: |
           mkdir -p ci-evidence
           for workspace in initial reference; do
-            docker compose -p lab-$workspace -f $workspace/compose.yaml ps -a >ci-evidence/$workspace-compose-ps.log 2>&1 || true
+            docker compose -p lab-$workspace -f $workspace/compose.yaml ps -a >ci-evidence/$workspace-cleanup-ps.log 2>&1 || true
             docker compose -p lab-$workspace -f $workspace/compose.yaml logs --no-color >ci-evidence/$workspace-cleanup-services.log 2>&1 || true
             for id in $(docker compose -p lab-$workspace -f $workspace/compose.yaml ps -aq); do
               docker inspect --format '{{.Name}} {{json .State.Health}}' "$id" || true
-            done >ci-evidence/$workspace-health.log 2>&1
+            done >ci-evidence/$workspace-cleanup-health.log 2>&1
           done
       - name: Cleanup isolated test services
         if: always()
