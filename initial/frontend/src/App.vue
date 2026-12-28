@@ -13,15 +13,29 @@ const loading=ref(false)
 const submitting=ref(false)
 const status=ref('')
 const error=ref('')
+const refreshError=ref('')
+const availabilityCurrent=ref(false)
+let loadedDay=''
 let loadSequence=0
 const selectedEquipment=computed(()=>devices.value.find(d=>d.id===equipmentId.value))
 const selectedSlot=computed(()=>selectedEquipment.value?.slots.find(s=>s.time===slot.value))
-const canBook=computed(()=>!!selectedSlot.value?.available&&!loading.value&&!submitting.value&&!!day.value)
+const canBook=computed(()=>!!selectedSlot.value?.available&&!loading.value&&!submitting.value&&availabilityCurrent.value&&!!day.value)
 const deviceName=(id:string)=>devices.value.find(d=>d.id===id)?.name||id
 
+class RequestError extends Error {
+  constructor(public code:number, message:string){super(message)}
+}
+async function responseError(response:Response):Promise<RequestError>{
+  let detail=''
+  try {
+    const body=await response.json()
+    detail=typeof body.message==='string'?body.message:typeof body.detail==='string'?body.detail:''
+  }catch{/* A non-JSON gateway failure still has a status code. */}
+  return new RequestError(response.status,detail||'Request failed (HTTP '+response.status+').')
+}
 async function getData<T>(url:string):Promise<T> {
   const response=await fetch(url,{cache:'no-store'})
-  if(!response.ok) throw new Error('Request failed')
+  if(!response.ok) throw await responseError(response)
   return (await response.json()).data as T
 }
 
@@ -30,7 +44,11 @@ async function refresh(clearMessage=true) {
   const seq=++loadSequence
   const current=day.value
   loading.value=true
+  availabilityCurrent.value=false
+  refreshError.value=''
   try {
+    if(!/^2030-05-(0[1-9]|[12][0-9]|3[01])$/.test(current))
+      throw new RequestError(400,'Date must be within May 2030.')
     const query=encodeURIComponent(current)
     const [nextDevices,nextReservations]=await Promise.all([
       getData<Equipment[]>('/api/equipment?date='+query),
@@ -38,13 +56,16 @@ async function refresh(clearMessage=true) {
     if(seq!==loadSequence)return
     devices.value=nextDevices
     reservations.value=nextReservations
-    if(!nextDevices.some(d=>d.id===equipmentId.value))equipmentId.value=''
+    loadedDay=current
+    availabilityCurrent.value=true
+    if(!nextDevices.some(d=>d.id===equipmentId.value)){equipmentId.value='';slot.value=''}
+    else if(slot.value&&!selectedSlot.value?.available)slot.value=''
     if(clearMessage)status.value='Availability updated.'
-  }catch{
+  }catch(cause){
     if(seq!==loadSequence)return
-    error.value='Could not load current availability. Check the connection and use Refresh to retry.'
-    devices.value=[]
-    reservations.value=[]
+    refreshError.value=cause instanceof RequestError&&cause.code<500
+      ? cause.message : 'Could not load current availability. Check the connection and use Refresh to retry.'
+    if(loadedDay!==current){devices.value=[];reservations.value=[];equipmentId.value='';slot.value=''}
   }finally{
     if(seq===loadSequence)loading.value=false
   }
@@ -77,6 +98,7 @@ onMounted(()=>void refresh())
         <button type="button" @click="refresh()" :disabled="loading||submitting">Refresh</button></div>
       <div class="field"><label for="date">Date</label>
         <input id="date" type="date" v-model="day" min="2030-05-01" max="2030-05-31" :disabled="submitting" required /></div>
+      <p v-if="refreshError" role="alert" class="error">{{refreshError}}</p>
       <p v-if="loading" role="status">Loading availability…</p>
       <div class="equipment-list">
         <article v-for="device in devices" :key="device.id" class="equipment-card">
