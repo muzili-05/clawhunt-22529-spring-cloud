@@ -4,10 +4,10 @@ Original reference is never changed; excludes generated output and caches.
 """
 import argparse, pathlib, shutil
 def replace_file(path, old, new):
-    text=path.read_text()
+    text=path.read_text(encoding='utf-8')
     if text.count(old)!=1:
         raise ValueError(f"Variant marker not unique: {path}")
-    path.write_text(text.replace(old,new,1))
+    path.write_text(text.replace(old,new,1),encoding='utf-8',newline='\n')
 def main():
     p=argparse.ArgumentParser()
     p.add_argument('kind',choices=('desktop-only','fake-success','alternative'))
@@ -19,7 +19,7 @@ def main():
     shutil.copytree(src,dest,ignore=shutil.ignore_patterns('target','node_modules','dist','logs','.git'))
     app=dest/'frontend/src/App.vue'
     if a.kind=='desktop-only':
-        with (dest/'frontend/src/style.css').open('a') as f:
+        with (dest/'frontend/src/style.css').open('a',encoding='utf-8',newline='\n') as f:
             f.write('\n/* DELIBERATELY DEFECTIVE: no booking interface at phone viewport */\n@media(max-width:600px){ .side{display:none!important} }\n')
     elif a.kind=='fake-success':
         replace_file(app,"async function book(){\n  if(!canBook.value)return","async function book(){\n  if(!canBook.value)return\n  status.value='Reservation confirmed.'; return")

@@ -54,7 +54,14 @@ wait_url(){
   echo "Service did not become ready: $1; see $logdir" >&2
   return 1
 }
-if [ ! -d frontend/dist ]; then echo "Build the frontend first" >&2; exit 1; fi
+if [ ! -d frontend/dist ] || [ ! -f frontend/node_modules/vite/bin/vite.js ]; then
+  echo "Build the frontend first (npm ci and npm run build)" >&2; exit 1
+fi
+for module in catalog-service booking-service gateway-service; do
+  if [ ! -f "$module/target/$module-1.0.0.jar" ]; then
+    echo "Missing compiled $module JAR; run Maven package first" >&2; exit 1
+  fi
+done
 SERVER_ADDRESS=127.0.0.1 SERVER_PORT="$catalog_port" java -jar catalog-service/target/catalog-service-1.0.0.jar >"$logdir/catalog.log" 2>&1 &
 pids+=("$!")
 wait_url "http://127.0.0.1:$catalog_port/actuator/health" "$!"
@@ -68,4 +75,4 @@ wait_url "http://127.0.0.1:$gateway_port/api/equipment?date=2030-05-10" "$!"
 pids+=("$!")
 wait_url "http://127.0.0.1:$web_port/api/equipment?date=2030-05-10" "$!"
 echo "Ready: web http://127.0.0.1:$web_port; gateway http://127.0.0.1:$gateway_port"
-wait -n "${pids[@]}"
+wait -n
