@@ -10,7 +10,7 @@ def replace_file(path, old, new):
     path.write_text(text.replace(old,new,1),encoding='utf-8',newline='\n')
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument('kind',choices=('desktop-only','fake-success','alternative'))
+    p.add_argument('kind',choices=('desktop-only','fake-success','missing-confirmation','fake-refresh','alternative'))
     p.add_argument('--reference',type=pathlib.Path,default=pathlib.Path('reference'))
     p.add_argument('--out',type=pathlib.Path,required=True)
     a=p.parse_args(); src=a.reference.resolve(); dest=a.out.resolve()
@@ -23,6 +23,11 @@ def main():
             f.write('\n/* DELIBERATELY DEFECTIVE: no booking interface at phone viewport */\n@media(max-width:600px){ .side{display:none!important} }\n')
     elif a.kind=='fake-success':
         replace_file(app,"async function book(){\n  if(!canBook.value)return","async function book(){\n  if(!canBook.value)return\n  status.value='Reservation confirmed.'; return")
+    elif a.kind=='missing-confirmation':
+        replace_file(app,"status.value='Reservation confirmed.'","status.value=''")
+    elif a.kind=='fake-refresh':
+        replace_file(app,"      await refresh(false)\n      return",
+          "      if(selectedSlot.value)selectedSlot.value.available=false\n      return")
     else:
         # Replace the efficient set lookup with a different correct linear scan of
         # actual persisted bookings; neither exact code nor data structure is part of the behavior contract.
@@ -33,5 +38,7 @@ def main():
         replace_file(ctrl,'''!occupied.contains(List.of(d.id(),s))''',
             '''dayReservations.stream().noneMatch(r -> r.deviceId().equals(d.id()) && r.slot().equals(s))''')
         replace_file(app,'Browse daily time slots','Find a time to use the lab')
+        replace_file(app,'{{device.id}}</p>','ID: {{device.id}}</p>')
+        replace_file(app,"status.value='Reservation confirmed.'","status.value='Successfully booked.'")
     print(f"Created {a.kind} at {dest}; build and run independently against fresh fixture.")
 if __name__=='__main__':main()

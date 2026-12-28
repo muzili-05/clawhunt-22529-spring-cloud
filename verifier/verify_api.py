@@ -54,6 +54,13 @@ class Client:
     def book(self, day, device, slot):
         return self.request("POST", "/api/reservations", {"deviceId":device,"date":day,"slot":slot})
 
+def error_reason(status, body):
+    check(isinstance(body, dict), f"HTTP {status}: missing JSON error explanation")
+    reason = next((body.get(k) for k in ("message","detail","error")
+                   if isinstance(body.get(k),str) and body[k].strip()), "")
+    check(reason.strip().lower() not in {"","bad request","not found","conflict","error","not implemented"},
+          f"HTTP {status}: missing specific error reason: {body}")
+
 def baseline(c):
     day = "2030-05-10"
     eq = c.equipment(day)
@@ -66,7 +73,14 @@ def baseline(c):
     check(c.avail(day,"microscope-01","09:00") is False,"Seed reservation not shown")
     check(c.avail(day,"oscilloscope-01","09:00") is True,"Unrelated seed state changed")
     check(c.avail("2030-05-11","microscope-01","09:00") is True,"Date filter has stale occupancy")
-    print("PASS baseline catalog, fixture and date separation")
+    for boundary in ("2030-05-01","2030-05-31"):
+        check(set(c.equipment(boundary))==DEVICES, f"Valid boundary rejected: {boundary}")
+    for path in ("/api/equipment","/api/reservations"):
+        for query in ("","?date=2030-06-01","?date=2030-05-32","?date="):
+            st,body=c.request("GET",path+query)
+            check(st==400,f"Invalid GET {path+query}: got HTTP {st}")
+            error_reason(st,body)
+    print("PASS baseline catalog, fixture, date separation and GET boundary validation")
 
 def reference(c):
     day="2030-05-12"; dev="microscope-01"; slot="10:00"
@@ -81,7 +95,9 @@ def reference(c):
     check(c.avail("2030-05-13",dev,slot) is True,"Unrelated date changed")
     matches=[x for x in c.reservations(day) if (x.get("deviceId"),x.get("date"),x.get("slot"))==(dev,day,slot)]
     check(len(matches)==1 and matches[0].get("id")==r["id"],"Reservation not reflected in list")
-    check(c.book(day,dev,slot)[0]==409,"Duplicate booking did not return HTTP 409")
+    st,body=c.book(day,dev,slot)
+    check(st==409,"Duplicate booking did not return HTTP 409")
+    error_reason(st,body)
     check(len([x for x in c.reservations(day) if x.get("deviceId")==dev and x.get("slot")==slot])==1,"Duplicate persisted")
     print("PASS booking persistence, cross-client occupancy and conflict")
     d="2030-05-14"
@@ -93,24 +109,33 @@ def reference(c):
         ({"deviceId":dev,"date":d,"slot":"12:37"},400),
         ({"deviceId":dev,"date":d},400),
         ({"date":d,"slot":"09:00"},400),
+        ({"deviceId":" ","date":d,"slot":"09:00"},400),
+        ({"deviceId":dev,"date":d,"slot":" "},400),
+        ({"deviceId":dev,"slot":"09:00"},400),
     ]:
         st,body=c.request("POST","/api/reservations",payload)
         check(st==expected,f"Validation {payload}: {st} != {expected}; {body}")
+        error_reason(st,body)
     check(c.reservations(d)==before and c.avail(d,dev,"09:00"),"Invalid input polluted state")
     print("PASS invalid date/slot, missing fields and unknown device")
-    day="2030-05-15"; dev="oscilloscope-01"; slot="11:00"
-    check(c.avail(day,dev,slot),"Race fixture dirty")
-    barrier=threading.Barrier(2)
-    def race():
-        local=Client(c.base)
-        barrier.wait(timeout=5)
-        return local.book(day,dev,slot)[0]
-    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
-        results=sorted(pool.map(lambda _:race(),range(2)))
-    check(results==[201,409],f"Concurrent bookings expected [201,409], got {results}")
-    check(len([x for x in c.reservations(day) if x.get("deviceId")==dev and x.get("slot")==slot])==1,"Race created multiple persisted records")
-    check(c.avail(day,dev,slot) is False,"After race slot remained available")
-    print("PASS concurrent conflicting requests: exactly one success")
+    # Independent dates and four synchronized clients per round reduce accidental
+    # passes of non-atomic check-then-insert implementations; not a load test.
+    dev="oscilloscope-01"; slot="11:00"
+    for day in ("2030-05-15","2030-05-16","2030-05-20","2030-05-21"):
+        check(c.avail(day,dev,slot),"Race fixture dirty")
+        barrier=threading.Barrier(4)
+        def race():
+            local=Client(c.base)
+            barrier.wait(timeout=5)
+            st,body=local.book(day,dev,slot)
+            if st==409: error_reason(st,body)
+            return st
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            results=sorted(pool.map(lambda _:race(),range(4)))
+        check(results==[201,409,409,409],f"Concurrent bookings expected one 201 and three 409, got {results}")
+        check(len([x for x in c.reservations(day) if x.get("deviceId")==dev and x.get("slot")==slot])==1,"Race created multiple persisted records")
+        check(c.avail(day,dev,slot) is False,"After race slot remained available")
+    print("PASS concurrent conflicting requests: four rounds, four clients, exactly one success each")
     
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
