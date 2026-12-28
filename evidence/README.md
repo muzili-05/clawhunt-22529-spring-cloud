@@ -18,3 +18,7 @@ This evidence covers clean native builds and startup, actual HTTP requests throu
 `environment.log` and `implementation/environment.txt` record actual versions and build commands. Per-workspace startup/service logs show actual processes. The dependency manifest is `implementation/resolved-dependency-manifest.json`. Each negative test is run independently after fresh startup, and a nonzero exit is an expected result only for that identified deliberately defective variant.
 
 The actual browser screenshots are captured by the verifier after real requests, not composited mockups. The public package may redact only executor-specific absolute working-directory prefixes in logs (replaced with `<workspace>` or `<variant workspace>`), leaving command arguments, test outputs, errors, timestamps and pass/fail results intact. Original unredacted logs are retained in the private working area. CI accepts a clean build using Docker Compose in a GitHub runner once the repository has been published and the workflow actually runs.
+
+## Docker Compose acceptance
+
+See [actual successful CI run, public original logs and screenshots](compose-ci/README.md). The native checks above remain independently recorded.
