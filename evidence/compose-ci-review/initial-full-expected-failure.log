@@ -1,0 +1,10 @@
+PASS baseline catalog, fixture, date separation and GET boundary validation
+Traceback (most recent call last):
+  File "/home/runner/work/clawhunt-22529-spring-cloud/clawhunt-22529-spring-cloud/verifier/verify_api.py", line 147, in <module>
+    if not args.baseline_only: reference(c)
+                               ^^^^^^^^^^^^
+  File "/home/runner/work/clawhunt-22529-spring-cloud/clawhunt-22529-spring-cloud/verifier/verify_api.py", line 89, in reference
+    check(st==201 and isinstance(obj,dict) and isinstance(obj.get("data"),dict),
+  File "/home/runner/work/clawhunt-22529-spring-cloud/clawhunt-22529-spring-cloud/verifier/verify_api.py", line 17, in check
+    raise AssertionError(message)
+AssertionError: Expected 201/data reservation, received 501: {'message': 'Booking is not implemented in starter'}

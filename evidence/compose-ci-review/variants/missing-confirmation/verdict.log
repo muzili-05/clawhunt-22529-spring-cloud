@@ -1,0 +1,1 @@
+PASS: correctly rejected missing-confirmation (exit 1)

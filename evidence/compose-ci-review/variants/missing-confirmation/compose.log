@@ -1,0 +1,233 @@
+ Image lab-missing-confirmation-booking Building 
+ Image lab-missing-confirmation-gateway Building 
+ Image lab-missing-confirmation-web Building 
+ Image lab-missing-confirmation-catalog Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.29kB done
+#1 DONE 0.0s
+
+#2 [web internal] load build definition from Dockerfile
+#2 transferring dockerfile: 311B done
+#2 DONE 0.0s
+
+#3 [gateway internal] load build definition from Dockerfile.backend
+#3 transferring dockerfile: 830B done
+#3 DONE 0.0s
+
+#4 [gateway internal] load metadata for docker.io/library/maven:3.9.11-eclipse-temurin-17
+#4 ...
+
+#5 [web internal] load metadata for docker.io/library/node:22.14.0-alpine
+#5 DONE 0.2s
+
+#4 [gateway internal] load metadata for docker.io/library/maven:3.9.11-eclipse-temurin-17
+#4 DONE 0.2s
+
+#6 [catalog internal] load metadata for docker.io/library/eclipse-temurin:17-jre-jammy
+#6 DONE 0.2s
+
+#7 [web internal] load metadata for docker.io/library/nginx:1.27.4-alpine
+#7 DONE 0.2s
+
+#8 [catalog internal] load .dockerignore
+#8 transferring context: 82B done
+#8 DONE 0.0s
+
+#9 [web internal] load .dockerignore
+#9 transferring context: 63B done
+#9 DONE 0.0s
+
+#10 [gateway stage-1 1/4] FROM docker.io/library/eclipse-temurin:17-jre-jammy@sha256:5a08413e590b6e5a47435cd77447bd965c76317a627dcc9b8239a43db5bde096
+#10 resolve docker.io/library/eclipse-temurin:17-jre-jammy@sha256:5a08413e590b6e5a47435cd77447bd965c76317a627dcc9b8239a43db5bde096 0.0s done
+#10 DONE 0.0s
+
+#11 [gateway build  1/10] FROM docker.io/library/maven:3.9.11-eclipse-temurin-17@sha256:e4a7ace3dc0d645ed97f8d9ad0b0d3f0b14fa8d150138f27f116d7105a639b82
+#11 resolve docker.io/library/maven:3.9.11-eclipse-temurin-17@sha256:e4a7ace3dc0d645ed97f8d9ad0b0d3f0b14fa8d150138f27f116d7105a639b82 0.0s done
+#11 DONE 0.0s
+
+#12 [web build 1/6] FROM docker.io/library/node:22.14.0-alpine@sha256:9bef0ef1e268f60627da9ba7d7605e8831d5b56ad07487d24d1aa386336d1944
+#12 resolve docker.io/library/node:22.14.0-alpine@sha256:9bef0ef1e268f60627da9ba7d7605e8831d5b56ad07487d24d1aa386336d1944 0.0s done
+#12 DONE 0.0s
+
+#13 [web stage-1 1/3] FROM docker.io/library/nginx:1.27.4-alpine@sha256:4ff102c5d78d254a6f0da062b3cf39eaf07f01eec0927fd21e219d0af8bc0591
+#13 resolve docker.io/library/nginx:1.27.4-alpine@sha256:4ff102c5d78d254a6f0da062b3cf39eaf07f01eec0927fd21e219d0af8bc0591 0.0s done
+#13 DONE 0.0s
+
+#14 [web internal] load build context
+#14 transferring context: 7.82kB done
+#14 DONE 0.0s
+
+#15 [web build 3/6] COPY package*.json ./
+#15 CACHED
+
+#16 [web build 2/6] WORKDIR /workspace
+#16 CACHED
+
+#17 [web build 4/6] RUN npm ci --no-audit --no-fund
+#17 CACHED
+
+#18 [booking internal] load build context
+#18 transferring context: 16.47kB done
+#18 DONE 0.0s
+
+#19 [booking build 10/10] RUN mvn -B -pl "booking-service" -am -DskipTests package && cp "booking-service"/target/*.jar /service.jar
+#19 CACHED
+
+#20 [booking stage-1 4/4] COPY --from=build /service.jar app.jar
+#20 CACHED
+
+#21 [catalog build 10/10] RUN mvn -B -pl "catalog-service" -am -DskipTests package && cp "catalog-service"/target/*.jar /service.jar
+#21 CACHED
+
+#22 [gateway build  4/10] COPY catalog-service/pom.xml catalog-service/pom.xml
+#22 CACHED
+
+#23 [gateway build  2/10] WORKDIR /workspace
+#23 CACHED
+
+#24 [gateway stage-1 3/4] WORKDIR /app
+#24 CACHED
+
+#25 [gateway build 10/10] RUN mvn -B -pl "gateway-service" -am -DskipTests package && cp "gateway-service"/target/*.jar /service.jar
+#25 CACHED
+
+#26 [gateway build  7/10] COPY catalog-service/src catalog-service/src
+#26 CACHED
+
+#27 [gateway stage-1 2/4] RUN apt-get update && apt-get install --no-install-recommends -y curl && rm -rf /var/lib/apt/lists/*
+#27 CACHED
+
+#28 [gateway build  3/10] COPY pom.xml ./
+#28 CACHED
+
+#29 [gateway build  5/10] COPY booking-service/pom.xml booking-service/pom.xml
+#29 CACHED
+
+#30 [gateway build  9/10] COPY gateway-service/src gateway-service/src
+#30 CACHED
+
+#31 [gateway build  6/10] COPY gateway-service/pom.xml gateway-service/pom.xml
+#31 CACHED
+
+#32 [gateway build  8/10] COPY booking-service/src booking-service/src
+#32 CACHED
+
+#33 [gateway stage-1 4/4] COPY --from=build /service.jar app.jar
+#33 CACHED
+
+#34 [catalog stage-1 4/4] COPY --from=build /service.jar app.jar
+#34 CACHED
+
+#35 [web build 5/6] COPY . .
+#35 DONE 0.0s
+
+#36 [catalog] exporting to image
+#36 exporting layers done
+#36 exporting manifest sha256:2788205d944990a32c946c5631280e1c98e592ddfac06f65459d26b7bf0e0f56 done
+#36 exporting config sha256:79891c18d7dc544803c0c7a7555b01216a77fbd38bd567f70c6a8a6d5d05cd61 done
+#36 exporting attestation manifest sha256:1459a5583aadfaed7a10794482941fc5af7fdfb3dd242a123988173c85e96b92 0.0s done
+#36 exporting manifest list sha256:81e186eb80f0cfde6c945603223f68c8997e9f9fb54a68d17781ce76003d6ebe
+#36 exporting manifest list sha256:81e186eb80f0cfde6c945603223f68c8997e9f9fb54a68d17781ce76003d6ebe 0.0s done
+#36 naming to docker.io/library/lab-missing-confirmation-catalog:latest done
+#36 unpacking to docker.io/library/lab-missing-confirmation-catalog:latest done
+#36 DONE 0.1s
+
+#37 [booking] exporting to image
+#37 exporting layers done
+#37 exporting manifest sha256:5ecbc435474830c7d9bbb728d4b9fe907da70add475e308b1e404592dbd14189 done
+#37 exporting config sha256:78bea34ed4c17a774be341128f99a74b57df9da437baffb924a5b69932e36205 done
+#37 exporting attestation manifest sha256:4aea03b5826e19ab39b91b9f258b57d9e6b3f7b791fb84ecd624bf36be8a2d01 0.0s done
+#37 exporting manifest list sha256:1e5045d6615f19af28e5c5230bbf70299a3b85a9d37a9c469dd3cf47145082df 0.0s done
+#37 naming to docker.io/library/lab-missing-confirmation-booking:latest done
+#37 unpacking to docker.io/library/lab-missing-confirmation-booking:latest done
+#37 DONE 0.1s
+
+#38 [gateway] exporting to image
+#38 exporting layers done
+#38 exporting manifest sha256:aebf9f31f225511dbd7f4cfac4dfe12c2354260a5b96e15e06fe40c70c6a91cb done
+#38 exporting config sha256:caf5935fa42c0c6a022b797eae8fdf6a7ea16e74f579385e4b17eb05955f7582 done
+#38 exporting attestation manifest sha256:091ece4c120358eecbd989967067baaaec11d16b2c763c5de9cad9afc421eacd 0.0s done
+#38 exporting manifest list sha256:77943639135506fba6e4849e0f75985c4ed93c6b7a64363654e7cf8e10fffd75 done
+#38 naming to docker.io/library/lab-missing-confirmation-gateway:latest done
+#38 unpacking to docker.io/library/lab-missing-confirmation-gateway:latest done
+#38 DONE 0.1s
+
+#39 [booking] resolving provenance for metadata file
+#39 DONE 0.1s
+
+#40 [catalog] resolving provenance for metadata file
+#40 DONE 0.1s
+
+#41 [gateway] resolving provenance for metadata file
+#41 DONE 0.0s
+
+#42 [web build 6/6] RUN npm run build
+#42 0.292 
+#42 0.292 > campus-lab-booking@1.0.0 build
+#42 0.292 > vue-tsc --noEmit && vite build
+#42 0.292 
+#42 2.561 vite v6.2.5 building for production...
+#42 2.675 transforming...
+#42 3.193 ✓ 11 modules transformed.
+#42 3.279 rendering chunks...
+#42 3.287 computing gzip size...
+#42 3.296 dist/index.html                  0.36 kB │ gzip:  0.27 kB
+#42 3.296 dist/assets/index-CULJMjBV.css   2.78 kB │ gzip:  1.18 kB
+#42 3.296 dist/assets/index-BSlNXVMw.js   68.61 kB │ gzip: 27.33 kB
+#42 3.297 ✓ built in 701ms
+#42 DONE 3.4s
+
+#43 [web stage-1 2/3] COPY nginx.conf /etc/nginx/conf.d/default.conf
+#43 CACHED
+
+#44 [web stage-1 3/3] COPY --from=build /workspace/dist /usr/share/nginx/html
+#44 DONE 0.0s
+
+#45 [web] exporting to image
+#45 exporting layers 0.0s done
+#45 exporting manifest sha256:47c83c9418d5cc31772e14a89cb9303ef5db0cc482b6aa777bb4e98ba29b936f done
+#45 exporting config sha256:175fd170cf6d246ab75ae7594f0c947cdbf66e41d1a8e3a266e942d64a8f093e done
+#45 exporting attestation manifest sha256:7495a34d0fea85b9bb5d83b5a3ecbaa2333b52fcfd5c84a860699c02b3498c59 done
+#45 exporting manifest list sha256:2ebc1888aeadb6a964d5a7c55a1a6cf1704e9ea3c7b95d7adfb210a97a5d0965 done
+#45 naming to docker.io/library/lab-missing-confirmation-web:latest done
+#45 unpacking to docker.io/library/lab-missing-confirmation-web:latest done
+#45 DONE 0.1s
+
+#46 [web] resolving provenance for metadata file
+#46 DONE 0.0s
+ Image lab-missing-confirmation-gateway Built 
+ Image lab-missing-confirmation-web Built 
+ Image lab-missing-confirmation-catalog Built 
+ Image lab-missing-confirmation-booking Built 
+ Network lab-missing-confirmation_default Creating 
+ Network lab-missing-confirmation_default Created 
+ Container lab-missing-confirmation-catalog-1 Creating 
+ Container lab-missing-confirmation-catalog-1 Created 
+ Container lab-missing-confirmation-booking-1 Creating 
+ Container lab-missing-confirmation-booking-1 Created 
+ Container lab-missing-confirmation-gateway-1 Creating 
+ Container lab-missing-confirmation-gateway-1 Created 
+ Container lab-missing-confirmation-web-1 Creating 
+ Container lab-missing-confirmation-web-1 Created 
+ Container lab-missing-confirmation-catalog-1 Starting 
+ Container lab-missing-confirmation-catalog-1 Started 
+ Container lab-missing-confirmation-catalog-1 Waiting 
+ Container lab-missing-confirmation-catalog-1 Healthy 
+ Container lab-missing-confirmation-booking-1 Starting 
+ Container lab-missing-confirmation-booking-1 Started 
+ Container lab-missing-confirmation-booking-1 Waiting 
+ Container lab-missing-confirmation-booking-1 Healthy 
+ Container lab-missing-confirmation-gateway-1 Starting 
+ Container lab-missing-confirmation-gateway-1 Started 
+ Container lab-missing-confirmation-gateway-1 Waiting 
+ Container lab-missing-confirmation-gateway-1 Healthy 
+ Container lab-missing-confirmation-web-1 Starting 
+ Container lab-missing-confirmation-web-1 Started 
+ Container lab-missing-confirmation-gateway-1 Waiting 
+ Container lab-missing-confirmation-web-1 Waiting 
+ Container lab-missing-confirmation-catalog-1 Waiting 
+ Container lab-missing-confirmation-booking-1 Waiting 
+ Container lab-missing-confirmation-booking-1 Healthy 
+ Container lab-missing-confirmation-catalog-1 Healthy 
+ Container lab-missing-confirmation-gateway-1 Healthy 
+ Container lab-missing-confirmation-web-1 Healthy 

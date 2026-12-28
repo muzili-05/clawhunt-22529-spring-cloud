@@ -1,3 +1,7 @@
+## Current complete verification after independent review
+
+[Actual GitHub Actions run 52310318832](compose-ci-review/README.md) (tested SHA f6583b36eca4003bc55a09d8d55abf2648e962d7) passed initial/reference and all independent variants: four genuinely defective implementations rejected for specific behavioral reasons, and a different correct implementation passed both suites. The original 65 artifact files are under compose-ci-review/. The native and earlier CI evidence below is historical, not evidence for the revised verifier.
+
 # Actual execution evidence — 2026-12-28
 This evidence covers clean native builds and startup, actual HTTP requests through the Spring Cloud Gateway and browser interactions with the served Vue frontend. Environment and command lines are recorded. No output below is a predicted result.
 

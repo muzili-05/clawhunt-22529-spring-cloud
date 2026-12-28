@@ -1,0 +1,14 @@
+PASS desktop catalog, reservation list and date regression
+CHECK mobile booking controls
+Traceback (most recent call last):
+  File "/home/runner/work/clawhunt-22529-spring-cloud/clawhunt-22529-spring-cloud/verifier/verify_ui.py", line 187, in <module>
+    if not args.baseline_only: full(browser,args)
+                               ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/clawhunt-22529-spring-cloud/clawhunt-22529-spring-cloud/verifier/verify_ui.py", line 111, in full
+    me=controls(m,args.ui,day,mobile=True)
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/clawhunt-22529-spring-cloud/clawhunt-22529-spring-cloud/verifier/verify_ui.py", line 15, in controls
+    check(page.evaluate("Math.max(document.documentElement.scrollWidth, window.innerWidth)")<=width+2,
+  File "/home/runner/work/clawhunt-22529-spring-cloud/clawhunt-22529-spring-cloud/verifier/verify_api.py", line 17, in check
+    raise AssertionError(message)
+AssertionError: Mobile horizontal overflow
