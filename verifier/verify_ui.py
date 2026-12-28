@@ -4,10 +4,16 @@ import argparse, os, pathlib, re
 from playwright.sync_api import sync_playwright, expect
 from verify_api import Client, check
 
-def controls(page, url, day):
+def controls(page, url, day, mobile=False):
     page.goto(url, wait_until="domcontentloaded")
     date=page.get_by_label("Date",exact=True)
     expect(date).to_be_visible(timeout=15000)
+    # Reject a desktop-width page before clicking controls that may be offscreen
+    # or intercepted on a mobile viewport.
+    if mobile:
+        width=page.viewport_size["width"]
+        check(page.evaluate("Math.max(document.documentElement.scrollWidth, window.innerWidth)")<=width+2,
+              "Mobile horizontal overflow")
     # Wait for a real refresh of the requested date, not merely a pre-existing option.
     def for_date(kind):
         return lambda r: f"/api/{kind}?date={day}" in r.url and r.request.method=="GET"
@@ -41,12 +47,12 @@ def reservation_visible(page, device, slot):
     expect(listing.get_by_text(slot,exact=False).first).to_be_visible()
 
 def mobile_fit(page):
-    check(page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"),
+    width=page.viewport_size["width"]
+    check(page.evaluate("Math.max(document.documentElement.scrollWidth, window.innerWidth)")<=width+2,
           "Mobile horizontal overflow")
     controls=[page.get_by_label(k,exact=True) for k in ("Date","Equipment","Time slot")]
     controls += [page.get_by_role("button",name=k,exact=True) for k in ("Refresh","Book")]
     controls += [region(page,r"availability|\u53ef\u7528")]
-    width=page.evaluate("window.innerWidth")
     for control in controls:
         expect(control).to_be_visible()
         box=control.bounding_box()
@@ -100,7 +106,7 @@ def full(browser, args):
     d=desktop.new_page(); m=mobile.new_page()
     for page in (d,m): page.set_default_timeout(12000)
     day="2030-05-17"
-    de=controls(d,args.ui,day); me=controls(m,args.ui,day)
+    de=controls(d,args.ui,day); me=controls(m,args.ui,day,mobile=True)
     mobile_fit(m)
     choose(m,me,"microscope-01","10:00")
     verify_book(m,cli,day,"microscope-01","10:00")
@@ -119,7 +125,7 @@ def full(browser, args):
     reservation_visible(m,"microscope-01","11:00")
     print("PASS genuine mobile and desktop booking; independent-context refresh sees occupancy; mobile width")
     # Race stale UI against an API booking. User must see conflict and refreshed state.
-    day="2030-05-18"; me=controls(m,args.ui,day)
+    day="2030-05-18"; me=controls(m,args.ui,day,mobile=True)
     select=choose(m,me,"oscilloscope-01","10:00")
     check(cli.book(day,"oscilloscope-01","10:00")[0]==201,"Conflict fixture creation failed")
     check(cli.book(day,"oscilloscope-01","11:00")[0]==201,"Second remote change fixture failed")
@@ -136,7 +142,7 @@ def full(browser, args):
     m.screenshot(path=str(args.evidence/"mobile-conflict.png"),full_page=True)
     print("PASS stale selection conflict and occupancy refresh")
     # Abort one real POST before it reaches server, then retry unmocked.
-    day="2030-05-19"; me=controls(m,args.ui,day)
+    day="2030-05-19"; me=controls(m,args.ui,day,mobile=True)
     select=choose(m,me,"laser-01","14:00")
     def fail_post(route):
         if route.request.method=="POST":
